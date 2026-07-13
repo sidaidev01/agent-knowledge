@@ -1,0 +1,2460 @@
+[
+  {
+    "entity_id": "ent_e5fc8009f8",
+    "name": "Accordingly",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_334b4fdd55",
+      "ku_9bb7312b26",
+      "ku_7fcc0bfd49"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_50995ec069",
+    "name": "ACIP",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_5f7b23caf7",
+      "ku_852f937c38",
+      "ku_51899f7fcf",
+      "ku_be3b6b1c96",
+      "ku_f13364fcaf",
+      "ku_845fbba3ca",
+      "ku_863884e0d1",
+      "ku_24df5517b9",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_7517fa6ea5",
+      "ku_e0aed878e6",
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_047609bc92",
+      "ku_3292e39d56",
+      "ku_6c1b2075dc",
+      "ku_74d29431ea",
+      "ku_21baa7412e",
+      "ku_aa758ddf9a",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_44920d53f2",
+    "name": "ACIP Adult Immunization Schedule",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a30ed960e7",
+    "name": "ACIP Recommendations In",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3555decc07",
+    "name": "ACIP Vaccine Recommendations",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_76f3b5a717",
+    "name": "Act",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_1fb900b5ca",
+      "ku_3f7abf174b",
+      "ku_852f937c38",
+      "ku_51899f7fcf",
+      "ku_f13364fcaf",
+      "ku_863884e0d1",
+      "ku_74d29431ea",
+      "ku_d3004082d1",
+      "ku_bc8c90152d",
+      "ku_5dcb8516b7",
+      "ku_334b4fdd55",
+      "ku_2b8029acc9",
+      "ku_5284fed8dd",
+      "ku_feb101dd35",
+      "ku_cc32288d97",
+      "ku_3368a141b2",
+      "ku_9a624106a4",
+      "ku_877f0ae239",
+      "ku_94d529116a",
+      "ku_3ba852bd23",
+      "ku_b5d9696e1b",
+      "ku_158e43ccb4",
+      "ku_352a198d74",
+      "ku_03725c8776",
+      "ku_822b9d064e",
+      "ku_f94a5c03e9",
+      "ku_73a738bb56",
+      "ku_799ad8e37d",
+      "ku_c7de5d5ec9",
+      "ku_cf9676b572",
+      "ku_74a0fd1f23",
+      "ku_87833d482a",
+      "ku_2775fbd11a",
+      "ku_aa309db82b",
+      "ku_5785bd2709",
+      "ku_3186db6ded",
+      "ku_90e205a76e",
+      "ku_c19f1d4ddb",
+      "ku_7d422fb2dc",
+      "ku_9f98eee480"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_34eb4c4ef0",
+    "name": "ACTION",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_2041247669",
+    "name": "Additional",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c19f1d4ddb"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_18f88a8030",
+    "name": "Additionally",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b",
+      "ku_21baa7412e",
+      "ku_334b4fdd55",
+      "ku_3bd4c2fb2e",
+      "ku_b5d9696e1b",
+      "ku_03725c8776",
+      "ku_2c7d2036ee",
+      "ku_9264e331eb",
+      "ku_c7de5d5ec9",
+      "ku_86a6c41698",
+      "ku_334f15ca0a",
+      "ku_94a29a5688",
+      "ku_0ed5fdb604",
+      "ku_87833d482a",
+      "ku_9f98eee480"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_cf8e087283",
+    "name": "Adjustment",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb900b5ca"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_58d2c66cdf",
+    "name": "Adult Vaccines Recommended",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_2c4cf97b62",
+    "name": "Advisory Committee",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_5f7b23caf7",
+      "ku_852f937c38",
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_405906c9d5",
+    "name": "After",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_d1e4b24f8d",
+      "ku_d558f19602",
+      "ku_9a624106a4",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_7fcc0bfd49",
+      "ku_74a0fd1f23",
+      "ku_2775fbd11a",
+      "ku_3186db6ded",
+      "ku_7d422fb2dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8038216504",
+    "name": "AIPs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_4c031ba36a",
+    "name": "Alissa Stoneking",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d87c448044",
+    "name": "All",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_f3701b0dde",
+      "ku_74d953a441",
+      "ku_db81a08eb9",
+      "ku_275e145da4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_48e09a4257",
+    "name": "Alternatively",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c8989d50ae"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_aa0ded32c2",
+    "name": "Although CMS",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_94d529116a",
+      "ku_86a6c41698"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f529938aab",
+    "name": "An MLR",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_877f0ae239"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_80ff69d5f5",
+    "name": "Annual",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a506a06392",
+    "name": "Annual Health Equity Analysis",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_176c8e52c8",
+    "name": "Annual Notice",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b4820563a5",
+    "name": "ANOC",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc",
+      "ku_65e44fcf00",
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b7c8ffb8fb",
+    "name": "Another",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_24df5517b9",
+      "ku_7517fa6ea5",
+      "ku_047609bc92",
+      "ku_aa758ddf9a",
+      "ku_158e43ccb4",
+      "ku_cf21a24319",
+      "ku_cf9676b572",
+      "ku_7e8a92b6ee",
+      "ku_275e145da4",
+      "ku_87833d482a",
+      "ku_5bf963b99b",
+      "ku_c19f1d4ddb"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_2c14cd8b94",
+    "name": "Anti",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c5fe0200d1",
+    "name": "Any",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3292e39d56",
+      "ku_6c4f1c7fea",
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bd209858c3",
+    "name": "AOMs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_51629adf4e",
+    "name": "Appeal Issues",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d9522be506",
+    "name": "Appeals Guidance",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_90e205a76e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d0db725b5d",
+    "name": "Applicability",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3eab929e37",
+    "name": "Applicable Cost",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d2005cc206",
+    "name": "Application",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_08fb5e04e1",
+    "name": "Applying",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_90e205a76e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8fa8a3c2de",
+    "name": "April",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_863884e0d1",
+      "ku_aa758ddf9a",
+      "ku_bc8c90152d",
+      "ku_3bd4c2fb2e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_21839c83f1",
+    "name": "Artificial Intelligence",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e910868a5e",
+    "name": "Assess",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c051ecb7fe"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1620d02c86",
+    "name": "Assuming",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_03725c8776"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9adc7a1161",
+    "name": "August",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_2b8029acc9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ebe8872498",
+    "name": "Automatic",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_49fef49fd4",
+    "name": "AV40 Medicare",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_13042ba638",
+    "name": "Background Section",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_de4095f7bb",
+    "name": "Background The Inflation Reduction",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f5dc1b622a",
+    "name": "Bank Identification Number",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9f98eee480"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_269f6e7dce",
+    "name": "Based",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5ef97ea073",
+      "ku_72a378236b",
+      "ku_7d422fb2dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_581734ca37",
+    "name": "Based Insurance Design",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_158e43ccb4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8832a02f7a",
+    "name": "Basis",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3ba852bd23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d1ef4731ec",
+    "name": "Because",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_845fbba3ca",
+      "ku_21baa7412e",
+      "ku_877f0ae239",
+      "ku_b5d9696e1b",
+      "ku_158e43ccb4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d57e1d0f8b",
+    "name": "Beneficiary Enrollment",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b05a693b9b",
+    "name": "Benefit Notice",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_400cb97f91",
+      "ku_5f7b23caf7",
+      "ku_65e44fcf00",
+      "ku_72a378236b",
+      "ku_86a6c41698",
+      "ku_cf9676b572",
+      "ku_b44ea01709",
+      "ku_5bf963b99b",
+      "ku_4e92132c0e",
+      "ku_c19f1d4ddb",
+      "ku_acbb0a51a1",
+      "ku_1939879bf4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d43ba22480",
+    "name": "Benefits",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bd2e7c5951",
+    "name": "BENEFITS Provision Description Financial",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5e7fdb2110",
+    "name": "Benefits TABLE",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7b49b96c64",
+    "name": "Bidding Instructions",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_160b68f20b",
+    "name": "Billing Code",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9a5d56716d",
+    "name": "BIN",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9f98eee480",
+      "ku_1939879bf4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a354b26d4e",
+    "name": "Biologics Price Competition",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5dcb8516b7",
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d6cb4b0668",
+    "name": "Biosimilars",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fc39b18f28",
+    "name": "Both",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_e0aed878e6"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ae3db5d2a2",
+    "name": "Breast Cancer Screening",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a0015ec89d",
+    "name": "Calculation",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_352a198d74"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_11fb6d5a10",
+    "name": "CDC",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_be3b6b1c96",
+      "ku_f13364fcaf",
+      "ku_24df5517b9",
+      "ku_6c1b2075dc",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_130e2797ba",
+    "name": "CDC Director",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf",
+      "ku_6c1b2075dc",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7391e11681",
+    "name": "Centers",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_852f937c38",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_eb27a3239c",
+    "name": "Certain",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_b5d9696e1b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d1d7f94378",
+    "name": "CFR",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5dcb8516b7",
+      "ku_352a198d74",
+      "ku_86a6c41698",
+      "ku_7e8a92b6ee"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_dbf0ac3272",
+    "name": "CFR Parts",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7550b672e1",
+    "name": "Change",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_09d4c7f101",
+    "name": "Chapter",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_845fbba3ca",
+      "ku_863884e0d1",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_e0aed878e6",
+      "ku_c8989d50ae",
+      "ku_047609bc92",
+      "ku_3292e39d56",
+      "ku_6c1b2075dc",
+      "ku_7be155c59b",
+      "ku_3bd4c2fb2e",
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7c08fe3e22",
+    "name": "Clarifying MA Organization Determinations",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_293ae992f4",
+    "name": "CMS",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_f3701b0dde",
+      "ku_6ab5ab4020",
+      "ku_1fb900b5ca",
+      "ku_3f7abf174b",
+      "ku_74d953a441",
+      "ku_dcdbc2e1ed",
+      "ku_852f937c38",
+      "ku_51899f7fcf",
+      "ku_863884e0d1",
+      "ku_24df5517b9",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_3daeb37207",
+      "ku_047609bc92",
+      "ku_3292e39d56",
+      "ku_6c1b2075dc",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_d3004082d1",
+      "ku_bc8c90152d",
+      "ku_5dcb8516b7",
+      "ku_3a48e69249",
+      "ku_cc32288d97",
+      "ku_3bd4c2fb2e",
+      "ku_437adc0b11",
+      "ku_6c4f1c7fea",
+      "ku_d558f19602",
+      "ku_9a624106a4",
+      "ku_4b0041e918",
+      "ku_877f0ae239",
+      "ku_94d529116a",
+      "ku_9bb7312b26",
+      "ku_3ba852bd23",
+      "ku_158e43ccb4",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_73a738bb56",
+      "ku_9c2da0375e",
+      "ku_2c7d2036ee",
+      "ku_9264e331eb",
+      "ku_cf21a24319",
+      "ku_73212fbebc",
+      "ku_65e44fcf00",
+      "ku_feb14ba789",
+      "ku_799ad8e37d",
+      "ku_7fcc0bfd49",
+      "ku_c7de5d5ec9",
+      "ku_72a378236b",
+      "ku_86a6c41698",
+      "ku_cf9676b572",
+      "ku_334f15ca0a",
+      "ku_74a0fd1f23",
+      "ku_b6ee45299a",
+      "ku_94a29a5688",
+      "ku_7e8a92b6ee",
+      "ku_0ed5fdb604",
+      "ku_275e145da4",
+      "ku_87833d482a",
+      "ku_9620c69805",
+      "ku_aa309db82b",
+      "ku_5785bd2709",
+      "ku_3186db6ded",
+      "ku_4e92132c0e",
+      "ku_c19f1d4ddb",
+      "ku_acbb0a51a1",
+      "ku_7d422fb2dc",
+      "ku_1939879bf4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f1fb65562f",
+    "name": "Codifying",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_94d529116a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_118a998981",
+    "name": "Comment",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf",
+      "ku_24df5517b9",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_047609bc92",
+      "ku_aa758ddf9a",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_bc8c90152d",
+      "ku_5284fed8dd",
+      "ku_3a48e69249",
+      "ku_cc32288d97",
+      "ku_437adc0b11",
+      "ku_6c4f1c7fea",
+      "ku_d558f19602",
+      "ku_877f0ae239",
+      "ku_94d529116a",
+      "ku_9bb7312b26",
+      "ku_158e43ccb4",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_9c2da0375e",
+      "ku_2c7d2036ee",
+      "ku_9264e331eb",
+      "ku_cf21a24319",
+      "ku_73212fbebc",
+      "ku_65e44fcf00",
+      "ku_feb14ba789",
+      "ku_799ad8e37d",
+      "ku_7fcc0bfd49",
+      "ku_cf9676b572",
+      "ku_334f15ca0a",
+      "ku_74a0fd1f23",
+      "ku_7e8a92b6ee",
+      "ku_0ed5fdb604",
+      "ku_275e145da4",
+      "ku_87833d482a",
+      "ku_9620c69805",
+      "ku_aa309db82b",
+      "ku_5785bd2709",
+      "ku_3186db6ded",
+      "ku_5bf963b99b",
+      "ku_4e92132c0e",
+      "ku_c19f1d4ddb",
+      "ku_acbb0a51a1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_51ca83aea2",
+    "name": "Commenters",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_877f0ae239",
+      "ku_94d529116a",
+      "ku_73212fbebc",
+      "ku_9620c69805",
+      "ku_5785bd2709"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1e0435684e",
+    "name": "Conclusion Finally",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_97332beb83",
+    "name": "Consequently",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_5dcb8516b7",
+      "ku_275e145da4",
+      "ku_7d422fb2dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8c305a07c6",
+    "name": "Consistent",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_be3b6b1c96",
+      "ku_863884e0d1",
+      "ku_7be155c59b",
+      "ku_877f0ae239",
+      "ku_f94a5c03e9",
+      "ku_9f98eee480"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_97e859c428",
+    "name": "Contract Year",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_74d953a441",
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1d14e53257",
+    "name": "Cosmetic Act",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_885dc4a9b3",
+    "name": "Cost",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_0fcafa046b",
+      "ku_9a624106a4",
+      "ku_352a198d74"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e1dec3cb3c",
+    "name": "Cost Plan Issues",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_754ca7c58c",
+    "name": "Cost Sharing",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f13364fcaf",
+      "ku_d3004082d1",
+      "ku_cc32288d97"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_628bc3a256",
+    "name": "Costs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6dafbcf610",
+    "name": "Coverage",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed",
+      "ku_852f937c38",
+      "ku_047609bc92",
+      "ku_d3004082d1",
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_49c2d50cac",
+    "name": "Coverage Determinations",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_90e205a76e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_92618a45d9",
+    "name": "Covered Insulin Product Section",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_13996bccde",
+    "name": "Covered Insulin Products",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e7a55d3ce7",
+    "name": "Covered Insulin Products Section",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_cc32288d97"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_25b8d4f7cd",
+    "name": "CTM",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_87833d482a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c09a2565eb",
+    "name": "DATES",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c35b07262f",
+    "name": "December",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74d953a441",
+      "ku_aa758ddf9a",
+      "ku_03725c8776",
+      "ku_9c2da0375e",
+      "ku_feb14ba789",
+      "ku_72a378236b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f3f1dd33eb",
+    "name": "Definition",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_bc8c90152d",
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_eb3c62690e",
+    "name": "Department",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_32ebd20e2f",
+    "name": "DEPARTMENT OF HEALTH AND",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_235acfdf13",
+    "name": "Director",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_079b16c30a",
+    "name": "Disease Control",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_64c7f26347",
+    "name": "Disenrollment",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d1658bdcaa",
+    "name": "DMR",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_845fbba3ca",
+      "ku_047609bc92",
+      "ku_3292e39d56",
+      "ku_7be155c59b",
+      "ku_437adc0b11",
+      "ku_6c4f1c7fea"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_34bc4636ef",
+    "name": "DMRs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_845fbba3ca",
+      "ku_7be155c59b",
+      "ku_3bd4c2fb2e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_edfbd675d6",
+    "name": "Drug",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_bc8c90152d",
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bca7f5148b",
+    "name": "Drug Administration",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_aedb18d0db",
+    "name": "Dually Eligible Enrollees Dually",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_400cb97f91"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_044cc3b179",
+    "name": "Dually Eligible Enrollees We",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5d3f344b5b",
+    "name": "Duration",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_cc32288d97"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6056180fbb",
+    "name": "Education Reconciliation Act",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_877f0ae239"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_da225248d2",
+    "name": "Effective",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e9fb9996dc",
+    "name": "Effective Date",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c5b871db7d",
+    "name": "EGWP",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_352a198d74"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_93a4c37b56",
+    "name": "EGWPs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3ba852bd23",
+      "ku_352a198d74"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_eb229edafc",
+    "name": "Elderly",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_f3701b0dde",
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_22834dd36b",
+    "name": "Elderly AGENCY",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ed9c23eac6",
+    "name": "Election",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d34f5dd404",
+    "name": "Election Under",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_822b9d064e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_cd01dc83f3",
+    "name": "Eligibility",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_822b9d064e",
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c4a1afe120",
+    "name": "Employer Group Waiver Plans",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3ba852bd23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_04e798e189",
+    "name": "Enforcement Issues",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_856abbd9d2",
+    "name": "Enhance Enrollee Protections",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fd9b210a51",
+    "name": "Enhancing Health Equity Analyses",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_efa9843476",
+    "name": "Enrollee Grievances",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_90e205a76e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9c2db14768",
+    "name": "Enrollee Targeted Outreach Consistent",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c7de5d5ec9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_26375e688c",
+    "name": "Enrollment",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_375983ebbc",
+    "name": "Ensuring Equitable Access",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_225a932ffc",
+    "name": "EOB",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_541c78ec2a",
+    "name": "EOC",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_047609bc92",
+      "ku_73212fbebc",
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3709214fb3",
+    "name": "Evaluate",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c051ecb7fe"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_100ec4462d",
+    "name": "Evidence",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_047609bc92",
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_672fccd70b",
+    "name": "Except",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9f98eee480"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7435355992",
+    "name": "Executive Order",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1b86af528c",
+    "name": "Executive Summary",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_73b8427ebc",
+    "name": "Explanation",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74a0fd1f23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0d196ace60",
+    "name": "Extra Help",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_799ad8e37d",
+      "ku_0ed5fdb604"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_04fef6d982",
+    "name": "Facilitate",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c051ecb7fe"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c52888225c",
+    "name": "Fall",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bf02c4a053",
+    "name": "FDA",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_be3b6b1c96",
+      "ku_f13364fcaf",
+      "ku_74d29431ea",
+      "ku_5dcb8516b7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e47db9a147",
+    "name": "Federal",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_400cb97f91",
+      "ku_5f7b23caf7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3ae4f3b22f",
+    "name": "Federal Food",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_87267fbb29",
+    "name": "Federal Register",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_74d953a441",
+      "ku_7517fa6ea5",
+      "ku_65e44fcf00",
+      "ku_87833d482a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_411ec43f47",
+    "name": "FFDCA",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_bc8c90152d",
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fcd6bc3ca8",
+    "name": "Fiasp",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_2b8029acc9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9ebb92e4e4",
+    "name": "Fiasp FlexTouch",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_2b8029acc9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_002694a78e",
+    "name": "Fiasp PenFill",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_2b8029acc9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_57f4e5d8bb",
+    "name": "FIDE SNP",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_cf9676b572"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d594c2cc0a",
+    "name": "Final",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_03725c8776"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bef82eb651",
+    "name": "Final Contract Year",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a95fd5c4e3",
+    "name": "Final CY",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a5ba9d62ca",
+      "ku_bc8c90152d",
+      "ku_03725c8776"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b68bf38501",
+    "name": "Final Part One Guidance",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9fef45b7af",
+    "name": "Final Part Two Guidance",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3a4b5b7092",
+    "name": "Finalization",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8f4e3e3c24",
+    "name": "Finally",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_24df5517b9",
+      "ku_5ef97ea073",
+      "ku_437adc0b11",
+      "ku_877f0ae239",
+      "ku_b5d9696e1b",
+      "ku_9264e331eb",
+      "ku_65e44fcf00",
+      "ku_b44ea01709",
+      "ku_5bf963b99b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e0996a37c1",
+    "name": "First",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_39ccb32d95",
+    "name": "Food",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_43eef9a62a",
+    "name": "For",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_be3b6b1c96",
+      "ku_863884e0d1",
+      "ku_db81a08eb9",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1",
+      "ku_2b8029acc9",
+      "ku_feb101dd35",
+      "ku_cc32288d97",
+      "ku_3368a141b2",
+      "ku_d558f19602",
+      "ku_b5d9696e1b",
+      "ku_c7de5d5ec9",
+      "ku_334f15ca0a",
+      "ku_b6ee45299a",
+      "ku_d8352e1544",
+      "ku_94a29a5688",
+      "ku_7e8a92b6ee",
+      "ku_4e92132c0e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_504a6b9e64",
+    "name": "FOR FURTHER INFORMATION CONTACT",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5acbe86898",
+    "name": "Formulary Inclusion",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e2d13ab782",
+    "name": "Fund",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c8c9184c23",
+    "name": "Furthermore",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_90e205a76e",
+      "ku_c19f1d4ddb"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_17be724eaf",
+    "name": "General PDE Submission Timeliness",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb900b5ca"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fcaf58fbbf",
+    "name": "General Questions",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9769d317be",
+    "name": "General Rule Section",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3ba852bd23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_eafd8d1cde",
+    "name": "Generally",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f13364fcaf",
+      "ku_cf21a24319"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_844189cfbd",
+    "name": "Generics",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1d71315e40",
+    "name": "Given",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f13364fcaf",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_c19f1d4ddb",
+      "ku_1939879bf4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_285b28344f",
+    "name": "Guardrails",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6df1ecfa4d",
+    "name": "Guidelines",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d55992bb08",
+    "name": "HCC",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a31fa0efbd",
+    "name": "HCCs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_834b34f16f",
+    "name": "Health",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5288c3f85c",
+    "name": "Health Care",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_877f0ae239"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fd95aae72e",
+    "name": "Health Equity Index Reward",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_abc16c6a9a",
+    "name": "Health Plan Management System",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_334f15ca0a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c5d3441a31",
+    "name": "HHS",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0f9f662baa",
+    "name": "HIDE SNP",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_cf9676b572"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_316cd516ef",
+    "name": "Hierarchical Condition Categories",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_500f872eb1",
+    "name": "However",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_845fbba3ca",
+      "ku_24df5517b9",
+      "ku_e0aed878e6",
+      "ku_c8989d50ae",
+      "ku_3daeb37207",
+      "ku_74d29431ea",
+      "ku_21baa7412e",
+      "ku_aa758ddf9a",
+      "ku_5ef97ea073",
+      "ku_d8f3f1f374",
+      "ku_3a48e69249",
+      "ku_cc32288d97",
+      "ku_3bd4c2fb2e",
+      "ku_8aa855e99a",
+      "ku_822b9d064e",
+      "ku_2c7d2036ee",
+      "ku_799ad8e37d",
+      "ku_7e8a92b6ee",
+      "ku_2775fbd11a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7b28807858",
+    "name": "HPMS",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_be3b6b1c96",
+      "ku_f13364fcaf",
+      "ku_863884e0d1",
+      "ku_6c1b2075dc",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1",
+      "ku_5dcb8516b7",
+      "ku_cc32288d97",
+      "ku_3368a141b2",
+      "ku_7be155c59b",
+      "ku_3bd4c2fb2e",
+      "ku_334f15ca0a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3d3dba5299",
+    "name": "HRA",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde",
+      "ku_400cb97f91",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_395c73c5f8",
+    "name": "HRAs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde",
+      "ku_400cb97f91",
+      "ku_3f7abf174b",
+      "ku_dcdbc2e1ed"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_186ae84d85",
+    "name": "Human Services",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f7519d3da0",
+    "name": "HUMAN SERVICES Centers",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c15eabc6ff",
+    "name": "Hunter Coohill",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_89ebddf636",
+    "name": "ICD",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4d2ed013d7",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_facd59351c",
+    "name": "ICPs",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_400cb97f91",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9cb60d83f9",
+    "name": "ICR",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9c2da0375e",
+      "ku_73212fbebc",
+      "ku_87833d482a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_cb00a3e1ed",
+    "name": "If ACIP",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_21baa7412e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b0a081283b",
+    "name": "If Part",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9c2da0375e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b8452186e2",
+    "name": "IHS",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5bf963b99b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_425ffc1422",
+    "name": "III",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde",
+      "ku_f94a5c03e9",
+      "ku_c7de5d5ec9",
+      "ku_90e205a76e",
+      "ku_c19f1d4ddb",
+      "ku_7d422fb2dc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9458a73262",
+    "name": "Immunization Practices",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_5f7b23caf7",
+      "ku_852f937c38",
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a9a581005e",
+    "name": "Impact",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_797efd83f8",
+    "name": "Implementation",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_bc8c90152d",
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_65932241d8",
+    "name": "Improving Experiences",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_400cb97f91",
+      "ku_3f7abf174b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3a500f0dfc",
+    "name": "In Chapter",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_7517fa6ea5"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_64cb8495ad",
+    "name": "Inclusive Care",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_4829e1f24c",
+      "ku_f3701b0dde",
+      "ku_74d953a441"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f1e12c78e6",
+    "name": "Income Subsidy",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3ba852bd23"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_385cd4492c",
+    "name": "Incurred",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_822b9d064e"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_df854eda25",
+    "name": "Indian Health Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5bf963b99b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f59b424095",
+    "name": "Inflation Reduction Act",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f3701b0dde",
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_51899f7fcf",
+      "ku_d3004082d1",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c7a51b2f42",
+    "name": "Inflation Reduction Act Changes",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_07e95f5b9c",
+    "name": "Information Collection Request",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7e67fb6ac8",
+    "name": "Initial Price Applicability Year",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_2b8029acc9"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_26c0582438",
+    "name": "Innovation Act",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_5dcb8516b7",
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.65
+  }
+]

@@ -1,0 +1,4677 @@
+[
+  {
+    "relationship_id": "rel_00929f4d63",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_50995ec069",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to ACIP in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b761324bc0",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_a30ed960e7",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to ACIP Recommendations In in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9e085c62ec",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_eaf89c7542",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e972e29e01",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_09d4c7f101",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Chapter in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1029d21a1c",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_9bb7312b26",
+      "ku_7fcc0bfd49"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_221b278c15",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4af845f1e6",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0635f79549",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b682905efa",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_a30ed960e7",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to ACIP Recommendations In in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_686a366d9a",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_be3b6b1c96",
+      "ku_24df5517b9",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1127fb7ef0",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e5df4b4d0f",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_09d4c7f101",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Chapter in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_863884e0d1",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_e0aed878e6",
+      "ku_047609bc92",
+      "ku_3292e39d56"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1e08105d9b",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_863884e0d1",
+      "ku_24df5517b9",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_3daeb37207",
+      "ku_047609bc92",
+      "ku_3292e39d56"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f6431f7fbe",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c66adde044",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6ee9a09c5b",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_852f937c38",
+      "ku_be3b6b1c96",
+      "ku_863884e0d1",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f563b9b42d",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0b3b5fe71a",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b065c9fa67",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_09d4c7f101",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to Chapter in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d198ff6e22",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_73ed21e36c",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7c42518128",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b22f8d40ba",
+    "source_entity_id": "ent_a30ed960e7",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "ACIP Recommendations In is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3cd95b2782",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "related_to",
+    "description": "CDC is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a",
+      "ku_d1e4b24f8d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_912f49f1a5",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_09d4c7f101",
+    "relationship_type": "related_to",
+    "description": "CDC is related to Chapter in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_36ab22a0f3",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "CDC is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_24df5517b9"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_13317a5224",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "CDC is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a2135ade0c",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "CDC is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ea5787f406",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "CDC is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_be3b6b1c96",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_19f75d5816",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_09d4c7f101",
+    "relationship_type": "related_to",
+    "description": "CDC Director is related to Chapter in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f8ebfd1242",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "CDC Director is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c3c5c5e034",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "CDC Director is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a1d9b85391",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "CDC Director is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e0fdfb4402",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "CDC Director is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f5e9983a22",
+    "source_entity_id": "ent_09d4c7f101",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Chapter is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_863884e0d1",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_047609bc92",
+      "ku_3292e39d56",
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a32429db38",
+    "source_entity_id": "ent_09d4c7f101",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "Chapter is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4b9fd8eac7",
+    "source_entity_id": "ent_09d4c7f101",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "Chapter is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9b5497f066",
+    "source_entity_id": "ent_09d4c7f101",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Chapter is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_863884e0d1",
+      "ku_7be155c59b"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d6676a29d9",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_97332beb83",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Consequently in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_5dcb8516b7",
+      "ku_7d422fb2dc",
+      "ku_275e145da4"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_59973f7a1d",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7cb56d2f2a",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "CMS is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_852f937c38",
+      "ku_863884e0d1",
+      "ku_d3004082d1",
+      "ku_5dcb8516b7",
+      "ku_cc32288d97"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_45af26b414",
+    "source_entity_id": "ent_97332beb83",
+    "target_entity_id": "ent_e9fb9996dc",
+    "relationship_type": "related_to",
+    "description": "Consequently is related to Effective Date in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4d3f5d96d2",
+    "source_entity_id": "ent_97332beb83",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Consequently is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc",
+      "ku_5dcb8516b7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fdf02b4ec7",
+    "source_entity_id": "ent_e9fb9996dc",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Effective Date is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_6c1b2075dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_65c509f8e4",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_76f3b5a717",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_969fffd851",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_18f88a8030",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Additionally in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_95daa70b30",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_3eab929e37",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Applicable Cost in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_365feb5b5d",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_a354b26d4e",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Biologics Price Competition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d979b3a108",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_e7a55d3ce7",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Covered Insulin Products Section in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1953f0badf",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a5ca56eb30",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_482430d65b",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4cf6bc6f7a",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_18f88a8030",
+    "relationship_type": "related_to",
+    "description": "Act is related to Additionally in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_6ab5ab4020",
+      "ku_b5d9696e1b",
+      "ku_03725c8776",
+      "ku_87833d482a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1d8580845d",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_3eab929e37",
+    "relationship_type": "related_to",
+    "description": "Act is related to Applicable Cost in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f65ccdddfe",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_a354b26d4e",
+    "relationship_type": "related_to",
+    "description": "Act is related to Biologics Price Competition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_5dcb8516b7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1f5582e9d4",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_e7a55d3ce7",
+    "relationship_type": "related_to",
+    "description": "Act is related to Covered Insulin Products Section in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_cc32288d97"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0730cc0c75",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Act is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f478c1e40b",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Act is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c12744cce6",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Act is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_5dcb8516b7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_aee075faf7",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_3eab929e37",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Applicable Cost in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2bd7ea408e",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_a354b26d4e",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Biologics Price Competition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1aabde5f4f",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_e7a55d3ce7",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Covered Insulin Products Section in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3573281b57",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b68ffb0a84",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8fb1c7a26e",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5e5f703aeb",
+    "source_entity_id": "ent_3eab929e37",
+    "target_entity_id": "ent_a354b26d4e",
+    "relationship_type": "related_to",
+    "description": "Applicable Cost is related to Biologics Price Competition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_11dd30f339",
+    "source_entity_id": "ent_3eab929e37",
+    "target_entity_id": "ent_e7a55d3ce7",
+    "relationship_type": "related_to",
+    "description": "Applicable Cost is related to Covered Insulin Products Section in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c8a89f0886",
+    "source_entity_id": "ent_3eab929e37",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Applicable Cost is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_416f1c8ede",
+    "source_entity_id": "ent_3eab929e37",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Applicable Cost is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dc371c9d11",
+    "source_entity_id": "ent_3eab929e37",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Applicable Cost is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1de9a37dab",
+    "source_entity_id": "ent_a354b26d4e",
+    "target_entity_id": "ent_e7a55d3ce7",
+    "relationship_type": "related_to",
+    "description": "Biologics Price Competition is related to Covered Insulin Products Section in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b85855f42e",
+    "source_entity_id": "ent_a354b26d4e",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Biologics Price Competition is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8842bbe499",
+    "source_entity_id": "ent_a354b26d4e",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Biologics Price Competition is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_db448fdb63",
+    "source_entity_id": "ent_a354b26d4e",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Biologics Price Competition is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_5dcb8516b7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_14643a8eab",
+    "source_entity_id": "ent_e7a55d3ce7",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "related_to",
+    "description": "Covered Insulin Products Section is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3de60910f0",
+    "source_entity_id": "ent_e7a55d3ce7",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Covered Insulin Products Section is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_95885b45d1",
+    "source_entity_id": "ent_e7a55d3ce7",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Covered Insulin Products Section is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_019cd06d96",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_411ec43f47",
+    "relationship_type": "related_to",
+    "description": "Definition is related to FFDCA in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0b9d716308",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "Definition is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c885f6807d",
+    "source_entity_id": "ent_411ec43f47",
+    "target_entity_id": "ent_26c0582438",
+    "relationship_type": "related_to",
+    "description": "FFDCA is related to Innovation Act in source content.",
+    "source_unit_ids": [
+      "ku_334b4fdd55"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3abba850d2",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_9bb7312b26",
+      "ku_7fcc0bfd49"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0fd1497032",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_9bb7312b26",
+      "ku_7fcc0bfd49",
+      "ku_24df5517b9",
+      "ku_c051ecb7fe",
+      "ku_db81a08eb9",
+      "ku_3daeb37207",
+      "ku_047609bc92",
+      "ku_bc8c90152d",
+      "ku_cc32288d97",
+      "ku_877f0ae239",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_799ad8e37d",
+      "ku_cf9676b572",
+      "ku_87833d482a",
+      "ku_5785bd2709",
+      "ku_3186db6ded",
+      "ku_2c7d2036ee",
+      "ku_9264e331eb",
+      "ku_0ed5fdb604",
+      "ku_d558f19602",
+      "ku_275e145da4",
+      "ku_73212fbebc",
+      "ku_65e44fcf00",
+      "ku_cf21a24319",
+      "ku_7e8a92b6ee",
+      "ku_6c4f1c7fea",
+      "ku_4e92132c0e",
+      "ku_acbb0a51a1",
+      "ku_3a48e69249",
+      "ku_9c2da0375e",
+      "ku_feb14ba789",
+      "ku_9620c69805"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_44ea3c1541",
+    "source_entity_id": "ent_e5fc8009f8",
+    "target_entity_id": "ent_405906c9d5",
+    "relationship_type": "related_to",
+    "description": "Accordingly is related to After in source content.",
+    "source_unit_ids": [
+      "ku_7fcc0bfd49"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2d0a22eb2b",
+    "source_entity_id": "ent_405906c9d5",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "After is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_7fcc0bfd49",
+      "ku_9a624106a4",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_3186db6ded",
+      "ku_7d422fb2dc",
+      "ku_d558f19602"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f13a911e15",
+    "source_entity_id": "ent_405906c9d5",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "related_to",
+    "description": "After is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_7fcc0bfd49",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_3186db6ded",
+      "ku_d558f19602"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f87efdff3a",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_76f3b5a717",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_863884e0d1",
+      "ku_74d29431ea"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_cd76ac2f94",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_18f88a8030",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Additionally in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_21baa7412e"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_03259352eb",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6f6ac0b5bc",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to For in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_be3b6b1c96",
+      "ku_863884e0d1",
+      "ku_db81a08eb9",
+      "ku_74d29431ea",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fd131f8b96",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d684057ecd",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_633bb6b9de",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "related_to",
+    "description": "Act is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2529e5788e",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Act is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_863884e0d1",
+      "ku_d3004082d1",
+      "ku_bc8c90152d",
+      "ku_5dcb8516b7",
+      "ku_cc32288d97",
+      "ku_9a624106a4",
+      "ku_877f0ae239",
+      "ku_352a198d74",
+      "ku_822b9d064e",
+      "ku_799ad8e37d",
+      "ku_cf9676b572",
+      "ku_87833d482a",
+      "ku_5785bd2709",
+      "ku_3186db6ded",
+      "ku_7d422fb2dc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9650d30256",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "Act is related to For in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_863884e0d1",
+      "ku_74d29431ea",
+      "ku_d3004082d1",
+      "ku_2b8029acc9",
+      "ku_feb101dd35",
+      "ku_cc32288d97",
+      "ku_3368a141b2",
+      "ku_b5d9696e1b"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ef0ae82282",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Act is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a8bc30b07b",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Act is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3f9bab9b5b",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6e49d3d807",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_87833d482a",
+      "ku_2c7d2036ee",
+      "ku_9264e331eb",
+      "ku_86a6c41698",
+      "ku_94a29a5688",
+      "ku_0ed5fdb604"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8e1df50ac7",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to For in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_b5d9696e1b",
+      "ku_94a29a5688"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b33953eddc",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fd456699d9",
+    "source_entity_id": "ent_18f88a8030",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Additionally is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9da26f70bf",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0bb6c07f72",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to For in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_81aeaa8a06",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_44ea425425",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d2994f2cae",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "CMS is related to For in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_863884e0d1",
+      "ku_db81a08eb9",
+      "ku_d3004082d1",
+      "ku_cc32288d97",
+      "ku_94a29a5688",
+      "ku_d558f19602",
+      "ku_7e8a92b6ee",
+      "ku_4e92132c0e",
+      "ku_b6ee45299a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e106b702ae",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3d90af7cca",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d",
+      "ku_f3701b0dde"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_df16580acd",
+    "source_entity_id": "ent_43eef9a62a",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "For is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5142a2d047",
+    "source_entity_id": "ent_43eef9a62a",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "For is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fda5498716",
+    "source_entity_id": "ent_9458a73262",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Immunization Practices is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_6ab5ab4020",
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a61530250c",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8678681c26",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_b05a693b9b",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Benefit Notice in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8bc9665a76",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_bd2e7c5951",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to BENEFITS Provision Description Financial in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6a124b64a0",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_5e7fdb2110",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Benefits TABLE in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d1b26befb7",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_628bc3a256",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Costs in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e630a1ff8a",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b59a55c00a",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_765a7b5cb8",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "ACIP is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4a8a7d55bb",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_b05a693b9b",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Benefit Notice in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b89ae9e6c0",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_bd2e7c5951",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to BENEFITS Provision Description Financial in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c8f46df41b",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_5e7fdb2110",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Benefits TABLE in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_139bd4fce1",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_628bc3a256",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Costs in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ba766f36c2",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_91d7545f61",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8074dc5094",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Advisory Committee is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_250e022fcc",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_bd2e7c5951",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to BENEFITS Provision Description Financial in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2e0770206c",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_5e7fdb2110",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to Benefits TABLE in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a982419d53",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_628bc3a256",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to Costs in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_15f136452b",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_db71485777",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2d6f51be86",
+    "source_entity_id": "ent_b05a693b9b",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Benefit Notice is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e1954ca4f3",
+    "source_entity_id": "ent_bd2e7c5951",
+    "target_entity_id": "ent_5e7fdb2110",
+    "relationship_type": "dependency",
+    "description": "BENEFITS Provision Description Financial is related to Benefits TABLE in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_17bcb8c377",
+    "source_entity_id": "ent_bd2e7c5951",
+    "target_entity_id": "ent_628bc3a256",
+    "relationship_type": "dependency",
+    "description": "BENEFITS Provision Description Financial is related to Costs in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dc23d8ccc1",
+    "source_entity_id": "ent_bd2e7c5951",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "BENEFITS Provision Description Financial is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a9648088c5",
+    "source_entity_id": "ent_bd2e7c5951",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "BENEFITS Provision Description Financial is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_aab469554f",
+    "source_entity_id": "ent_bd2e7c5951",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "BENEFITS Provision Description Financial is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_aabcda4d7d",
+    "source_entity_id": "ent_5e7fdb2110",
+    "target_entity_id": "ent_628bc3a256",
+    "relationship_type": "dependency",
+    "description": "Benefits TABLE is related to Costs in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_32b190ac36",
+    "source_entity_id": "ent_5e7fdb2110",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "Benefits TABLE is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5ec3cd0145",
+    "source_entity_id": "ent_5e7fdb2110",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "Benefits TABLE is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0a7938f097",
+    "source_entity_id": "ent_5e7fdb2110",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Benefits TABLE is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c5686f8617",
+    "source_entity_id": "ent_628bc3a256",
+    "target_entity_id": "ent_e47db9a147",
+    "relationship_type": "dependency",
+    "description": "Costs is related to Federal in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_76346b6778",
+    "source_entity_id": "ent_628bc3a256",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "Costs is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1880b67a90",
+    "source_entity_id": "ent_628bc3a256",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Costs is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4d4f0ec15f",
+    "source_entity_id": "ent_e47db9a147",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "dependency",
+    "description": "Federal is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4fde924ecb",
+    "source_entity_id": "ent_e47db9a147",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Federal is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_25aa6c3eb1",
+    "source_entity_id": "ent_9458a73262",
+    "target_entity_id": "ent_a9a581005e",
+    "relationship_type": "dependency",
+    "description": "Immunization Practices is related to Impact in source content.",
+    "source_unit_ids": [
+      "ku_5f7b23caf7"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_154865d80f",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_58d2c66cdf",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Adult Vaccines Recommended in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_44455fd244",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_13042ba638",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Background Section in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d6cba9438a",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_7b49b96c64",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Bidding Instructions in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_238f9241cf",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6b8e3e6a77",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c9d0111ed4",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_047609bc92"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a5dc32af4b",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2934433560",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_12b452d151",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_410dddf427",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_00b32d6dcf",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e7cdaaffda",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_58d2c66cdf",
+    "relationship_type": "related_to",
+    "description": "Act is related to Adult Vaccines Recommended in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_04ad69701a",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_13042ba638",
+    "relationship_type": "related_to",
+    "description": "Act is related to Background Section in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9f088a02ca",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_7b49b96c64",
+    "relationship_type": "related_to",
+    "description": "Act is related to Bidding Instructions in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_bad554437d",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "Act is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2c59b3e459",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Act is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_bae51d736e",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Act is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b798875af1",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Act is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_10fd0bcb92",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Act is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fd0529d551",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Act is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ba48ea6db9",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Act is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_863884e0d1",
+      "ku_d3004082d1",
+      "ku_5dcb8516b7",
+      "ku_cc32288d97",
+      "ku_3368a141b2"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_98cf4b9dba",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Act is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_bc8c90152d",
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c32a095d7c",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Act is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f41929d4f5",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dff22312e9",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_13042ba638",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Background Section in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d4b7d0ba1e",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_7b49b96c64",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Bidding Instructions in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5286605b18",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_27645e0288",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_55b6e8e748",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_08b9779186",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5e1f72b50a",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c3e2ae51d0",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c647b57c67",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c50f9e7471",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a341469453",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9eb4c6b98b",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_547d419f8b",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_06591de53e",
+    "source_entity_id": "ent_58d2c66cdf",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Adult Vaccines Recommended is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_24a7aa5f1c",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_13042ba638",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Background Section in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_29f5fdcb71",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_7b49b96c64",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Bidding Instructions in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_729ce76476",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d26e48c200",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ca8ba19e35",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7286103040",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8cae07d245",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_17227e76a0",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_002fe5b273",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0cc1b38e7f",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_07d2724706",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Advisory Committee is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c99d680f17",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_7b49b96c64",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Bidding Instructions in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3f5ca2936e",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_721f8573d8",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_70696f1a4e",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b9cfb78db5",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6b38b129b5",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0cdc99f41e",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6fa3cac144",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_18e85c0303",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7a45dbdb27",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4b5f8e64d1",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fdcf723346",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_eaf69b13c3",
+    "source_entity_id": "ent_13042ba638",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Background Section is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9ca5444a3d",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_7391e11681",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Centers in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_094720eafb",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d46c130807",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4d03e47cbf",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fef08faed2",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3c6786061e",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e2dba27180",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_40fd4e2a15",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0b7ac90188",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1543df93a1",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4bc68b8073",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4e59b5ec2a",
+    "source_entity_id": "ent_7b49b96c64",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Bidding Instructions is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2345c04964",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "related_to",
+    "description": "Centers is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_42843c2efc",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_4829e1f24c"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6d2f5992f0",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c6b3e2c668",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_63853a0c99",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_24fe1aaca1",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dd097130bd",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Centers is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_90226d7327",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5c6fb49ee5",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a968b2ce4f",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d79b62c130",
+    "source_entity_id": "ent_7391e11681",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Centers is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b638702260",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_97e859c428",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d",
+      "ku_4829e1f24c",
+      "ku_74d953a441"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_bcb32c61ce",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_047609bc92",
+      "ku_d3004082d1",
+      "ku_dcdbc2e1ed",
+      "ku_73212fbebc"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a512ed196b",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_21f47fd7d3",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_11fcaf1acb",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c943975064",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_bc8c90152d",
+      "ku_9a624106a4"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d9c99c120e",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "CMS is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ebfbccac8d",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_6dafbcf610",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Coverage in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d40a1e45b6",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2c62cee376",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a134d0dc24",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_79e6a4c625",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8bfa9b5127",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6b6270f167",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5dc50aab9f",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1801f79eb7",
+    "source_entity_id": "ent_97e859c428",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Contract Year is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_eb54dddf14",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_235acfdf13",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Director in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9b5705eb94",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_51d886ee3d",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_c32abbaefb",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_42f98e2e91",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_530c127a7a",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0c2d6897ee",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b89f9ebfca",
+    "source_entity_id": "ent_6dafbcf610",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Coverage is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8f0a8c92a6",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_bef82eb651",
+    "relationship_type": "related_to",
+    "description": "Director is related to Final Contract Year in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_33fe7fac1d",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Director is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ff29c3ac5e",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Director is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8e7f263d0d",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Director is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_769118e1b6",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Director is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_65d4799fcb",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Director is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2b2969d7c4",
+    "source_entity_id": "ent_235acfdf13",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Director is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6694f824c6",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_abc16c6a9a",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to Health Plan Management System in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_273e615a3e",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_aa758ddf9a",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8dbd4b50a6",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4dff385b81",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f2ce399125",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e5a663dd6d",
+    "source_entity_id": "ent_bef82eb651",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Final Contract Year is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_af60ec0dce",
+    "source_entity_id": "ent_abc16c6a9a",
+    "target_entity_id": "ent_7b28807858",
+    "relationship_type": "related_to",
+    "description": "Health Plan Management System is related to HPMS in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2f96d40222",
+    "source_entity_id": "ent_abc16c6a9a",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "Health Plan Management System is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_059e9b53f7",
+    "source_entity_id": "ent_abc16c6a9a",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Health Plan Management System is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_63b29a8333",
+    "source_entity_id": "ent_abc16c6a9a",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Health Plan Management System is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b0c70f458d",
+    "source_entity_id": "ent_abc16c6a9a",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Health Plan Management System is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_12eebb3a78",
+    "source_entity_id": "ent_7b28807858",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "related_to",
+    "description": "HPMS is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_881ad21064",
+    "source_entity_id": "ent_7b28807858",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "HPMS is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0b4c8ededa",
+    "source_entity_id": "ent_7b28807858",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "HPMS is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_090d6ab36e",
+    "source_entity_id": "ent_7b28807858",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "HPMS is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0484cf727e",
+    "source_entity_id": "ent_9458a73262",
+    "target_entity_id": "ent_797efd83f8",
+    "relationship_type": "related_to",
+    "description": "Immunization Practices is related to Implementation in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3205f807db",
+    "source_entity_id": "ent_9458a73262",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Immunization Practices is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9eaff188b7",
+    "source_entity_id": "ent_797efd83f8",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "related_to",
+    "description": "Implementation is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_bc8c90152d"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_380543717e",
+    "source_entity_id": "ent_797efd83f8",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Implementation is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3a478563ed",
+    "source_entity_id": "ent_f59b424095",
+    "target_entity_id": "ent_c7a51b2f42",
+    "relationship_type": "related_to",
+    "description": "Inflation Reduction Act is related to Inflation Reduction Act Changes in source content.",
+    "source_unit_ids": [
+      "ku_852f937c38",
+      "ku_d3004082d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_21dd5d66f2",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_76f3b5a717",
+    "relationship_type": "control",
+    "description": "ACIP is related to Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6f74c1c60b",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "control",
+    "description": "ACIP is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_adc03b9276",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_8fa8a3c2de",
+    "relationship_type": "control",
+    "description": "ACIP is related to April in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_081f891229",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "control",
+    "description": "ACIP is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e652aeafd6",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "control",
+    "description": "ACIP is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_89ff7170d3",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "ACIP is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0833811584",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "ACIP is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ef8d193fb5",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "ACIP is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7b8da942c0",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "ACIP is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_99faec1f04",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "ACIP is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_48b0700797",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "ACIP is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5acc143861",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "ACIP is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_62920b2c49",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "ACIP is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4845ce6a23",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "ACIP is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4605fb13e2",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_2c4cf97b62",
+    "relationship_type": "control",
+    "description": "Act is related to Advisory Committee in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8b71c4b5b5",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_8fa8a3c2de",
+    "relationship_type": "control",
+    "description": "Act is related to April in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_903f8919a3",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "control",
+    "description": "Act is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_775092cfd5",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "control",
+    "description": "Act is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_89830c9dc5",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "Act is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0d7ca6f5dd",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "Act is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_32d546ce25",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "Act is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_44495d9961",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "Act is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ff8ceeae39",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "Act is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d2cb14d25b",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Act is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3393a7f15e",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Act is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_555d340593",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Act is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a612cffe2c",
+    "source_entity_id": "ent_76f3b5a717",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Act is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_27414e0b3a",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_8fa8a3c2de",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to April in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_659dceee4b",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a903b85203",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9eff52d928",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1d8e5ea2e3",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0b9954b470",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_7987dc93e7",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_43d20e1322",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f02423aa18",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_750fb5c691",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a23444911b",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b89099ce1b",
+    "source_entity_id": "ent_2c4cf97b62",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Advisory Committee is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4063b36ba4",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "control",
+    "description": "April is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_2bdee15a40",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "control",
+    "description": "April is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_bfcda00ace",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "April is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3409c03e11",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "April is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_457471b754",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "April is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1bf5d1e165",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "April is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9bed5ebce1",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "April is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d9d9f4ae58",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "April is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1bc57eafb5",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "April is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_cf99c27c22",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "April is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a64c067593",
+    "source_entity_id": "ent_8fa8a3c2de",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "April is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ef16f8d804",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_130e2797ba",
+    "relationship_type": "control",
+    "description": "CDC is related to CDC Director in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9f82e605b6",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "CDC is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_99bd8c099f",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "CDC is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_48e8d7309e",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "CDC is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1f81e01672",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "CDC is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0db8c1f954",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "CDC is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6d63ec22c5",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "CDC is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4c48a5010a",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "CDC is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_270fa8a8db",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "CDC is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9f67fcfb92",
+    "source_entity_id": "ent_11fb6d5a10",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "CDC is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_76e37a3e35",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_293ae992f4",
+    "relationship_type": "control",
+    "description": "CDC Director is related to CMS in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8ae7698f2f",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4fc8c98af7",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3e709b013b",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_9c49d4ed83",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ff0277d299",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "CDC Director is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4ed86db537",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8abeda5a74",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_cb4efc157f",
+    "source_entity_id": "ent_130e2797ba",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "CDC Director is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_913b0fd28d",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_118a998981",
+    "relationship_type": "control",
+    "description": "CMS is related to Comment in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a177cd62a6",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "CMS is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4afb396777",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "CMS is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_429bcc023b",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "CMS is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_277fb207e1",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "CMS is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_38e72725f7",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "CMS is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dc60d9cb79",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "CMS is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ebfe56ccd9",
+    "source_entity_id": "ent_293ae992f4",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "CMS is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_25fe16b2e6",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_f3f1dd33eb",
+    "relationship_type": "control",
+    "description": "Comment is related to Definition in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1420919e46",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "Comment is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fc3c4ee4ff",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "Comment is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_cb64509ae0",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Comment is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f7386796bc",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Comment is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_152dfc3074",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Comment is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6e017c720b",
+    "source_entity_id": "ent_118a998981",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Comment is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f6bc870c83",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_079b16c30a",
+    "relationship_type": "control",
+    "description": "Definition is related to Disease Control in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4b711ea192",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "Definition is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0780a9ab25",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Definition is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6b5d63b1f6",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Definition is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_f73e61f1d3",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Definition is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5d30ec75b7",
+    "source_entity_id": "ent_f3f1dd33eb",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Definition is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8d675421cf",
+    "source_entity_id": "ent_079b16c30a",
+    "target_entity_id": "ent_bca7f5148b",
+    "relationship_type": "control",
+    "description": "Disease Control is related to Drug Administration in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_0f15ae0642",
+    "source_entity_id": "ent_079b16c30a",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Disease Control is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf",
+      "ku_f13364fcaf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a031ea6d3b",
+    "source_entity_id": "ent_079b16c30a",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Disease Control is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ed6b9086f5",
+    "source_entity_id": "ent_079b16c30a",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Disease Control is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_1bcb2baad5",
+    "source_entity_id": "ent_079b16c30a",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Disease Control is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8001f8a3d6",
+    "source_entity_id": "ent_bca7f5148b",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "control",
+    "description": "Drug Administration is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a59db707be",
+    "source_entity_id": "ent_bca7f5148b",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "Drug Administration is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b4748afc33",
+    "source_entity_id": "ent_bca7f5148b",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Drug Administration is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_6fd529bb01",
+    "source_entity_id": "ent_bca7f5148b",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Drug Administration is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_8c9d09436e",
+    "source_entity_id": "ent_bf02c4a053",
+    "target_entity_id": "ent_39ccb32d95",
+    "relationship_type": "control",
+    "description": "FDA is related to Food in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a6817d7e07",
+    "source_entity_id": "ent_bf02c4a053",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "FDA is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_b76f2ea888",
+    "source_entity_id": "ent_bf02c4a053",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "FDA is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_d3d0f7f300",
+    "source_entity_id": "ent_39ccb32d95",
+    "target_entity_id": "ent_9458a73262",
+    "relationship_type": "control",
+    "description": "Food is related to Immunization Practices in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_aa6513c679",
+    "source_entity_id": "ent_39ccb32d95",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Food is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ad2d012dac",
+    "source_entity_id": "ent_9458a73262",
+    "target_entity_id": "ent_f59b424095",
+    "relationship_type": "control",
+    "description": "Immunization Practices is related to Inflation Reduction Act in source content.",
+    "source_unit_ids": [
+      "ku_51899f7fcf"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_729fab950f",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_44920d53f2",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to ACIP Adult Immunization Schedule in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_42cdc82432",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_3555decc07",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to ACIP Vaccine Recommendations in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_a431ad8455",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_8c305a07c6",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Consistent in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96",
+      "ku_863884e0d1"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_5c3d51be30",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96",
+      "ku_74d29431ea"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dca9371d1b",
+    "source_entity_id": "ent_50995ec069",
+    "target_entity_id": "ent_6df1ecfa4d",
+    "relationship_type": "related_to",
+    "description": "ACIP is related to Guidelines in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_e327c2bbe9",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_3555decc07",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to ACIP Vaccine Recommendations in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_4a9f6ed692",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_11fb6d5a10",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to CDC in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_3c60ddea9b",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_8c305a07c6",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to Consistent in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_dcd0776e8a",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_bf02c4a053",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to FDA in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_fddfb06345",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_43eef9a62a",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to For in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "relationship_id": "rel_ed3a4d4724",
+    "source_entity_id": "ent_44920d53f2",
+    "target_entity_id": "ent_6df1ecfa4d",
+    "relationship_type": "related_to",
+    "description": "ACIP Adult Immunization Schedule is related to Guidelines in source content.",
+    "source_unit_ids": [
+      "ku_be3b6b1c96"
+    ],
+    "confidence": 0.55
+  }
+]

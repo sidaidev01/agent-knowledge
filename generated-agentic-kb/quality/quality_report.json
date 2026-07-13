@@ -1,0 +1,10 @@
+{
+  "job_id": "20260713083030-ddea0e64",
+  "confidence_score": 0.83,
+  "findings": [],
+  "missing_information": [
+    "doc_cc60b29b9279.business_unit",
+    "doc_cc60b29b9279.owner",
+    "doc_cc60b29b9279.version"
+  ]
+}
