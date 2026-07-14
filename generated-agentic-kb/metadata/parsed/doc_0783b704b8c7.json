@@ -1,0 +1,39 @@
+{
+  "document_id": "doc_0783b704b8c7",
+  "source_path": "C:\\Users\\sidharth.manmadhan\\OneDrive - ascendion\\Documents\\kb_pipeline\\input_files\\hld_assumptions_constraints.md",
+  "file_name": "hld_assumptions_constraints.md",
+  "extension": ".md",
+  "text": "# HLD Assumptions and Constraints\n\nOwner: Architecture Team\nVersion: 1.0\n\n## Assumptions\n\n- Users authenticate through an enterprise identity provider.\n- Downstream systems expose APIs or message-based interfaces.\n- Product and business teams will provide final field-level validation rules.\n- Operational users will define manual review criteria before implementation.\n- Reporting requirements will evolve after initial usage feedback.\n\n## Constraints\n\n- The system must comply with enterprise security and data handling standards.\n- The solution must avoid direct database access from client applications.\n- All privileged actions must be authorized.\n- The system must preserve audit traceability for critical actions.\n- The architecture must support future integration without major redesign.\n\n## Open Questions\n\n- What are the final role definitions and permission boundaries?\n- What payload size should be considered normal for request intake?\n- Which downstream failures are retryable versus permanent?\n- What is the expected request volume per hour and per day?\n- What retention period is required for audit records?\n- Which notification channels are mandatory for the first release?\n\n",
+  "sections": [
+    {
+      "title": "HLD Assumptions and Constraints",
+      "content": "Owner: Architecture Team\nVersion: 1.0",
+      "level": 1,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Assumptions",
+      "content": "- Users authenticate through an enterprise identity provider.\n- Downstream systems expose APIs or message-based interfaces.\n- Product and business teams will provide final field-level validation rules.\n- Operational users will define manual review criteria before implementation.\n- Reporting requirements will evolve after initial usage feedback.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Constraints",
+      "content": "- The system must comply with enterprise security and data handling standards.\n- The solution must avoid direct database access from client applications.\n- All privileged actions must be authorized.\n- The system must preserve audit traceability for critical actions.\n- The architecture must support future integration without major redesign.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Open Questions",
+      "content": "- What are the final role definitions and permission boundaries?\n- What payload size should be considered normal for request intake?\n- Which downstream failures are retryable versus permanent?\n- What is the expected request volume per hour and per day?\n- What retention period is required for audit records?\n- Which notification channels are mandatory for the first release?",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    }
+  ],
+  "tables": [],
+  "raw_metadata": {}
+}

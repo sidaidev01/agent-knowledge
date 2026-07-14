@@ -1,0 +1,20 @@
+{
+  "document_id": "doc_bdd550153c25",
+  "source_path": "C:\\Users\\sidharth.manmadhan\\OneDrive - ascendion\\Documents\\kb_pipeline\\input_files\\hld_non_functional_requirements.json",
+  "file_name": "hld_non_functional_requirements.json",
+  "extension": ".json",
+  "text": "document.title: Non-Functional Requirements\ndocument.owner: Architecture / Engineering Team\ndocument.version: 1.0\nrequirements[0].id: NFR-001\nrequirements[0].category: performance\nrequirements[0].requirement: The request intake API should respond within two seconds for normal payload sizes.\nrequirements[0].priority: high\nrequirements[1].id: NFR-002\nrequirements[1].category: availability\nrequirements[1].requirement: The system should target 99.5 percent availability during business hours.\nrequirements[1].priority: high\nrequirements[2].id: NFR-003\nrequirements[2].category: security\nrequirements[2].requirement: Sensitive data must be encrypted in transit and at rest.\nrequirements[2].priority: high\nrequirements[3].id: NFR-004\nrequirements[3].category: auditability\nrequirements[3].requirement: Critical user and system actions must be captured in an audit log.\nrequirements[3].priority: high\nrequirements[4].id: NFR-005\nrequirements[4].category: scalability\nrequirements[4].requirement: Request intake and workflow processing should scale horizontally.\nrequirements[4].priority: medium\nrequirements[5].id: NFR-006\nrequirements[5].category: recoverability\nrequirements[5].requirement: Workflow state must be recoverable after service restart or transient infrastructure failure.\nrequirements[5].priority: high",
+  "sections": [
+    {
+      "title": "Structured Data",
+      "content": "document.title: Non-Functional Requirements\ndocument.owner: Architecture / Engineering Team\ndocument.version: 1.0\nrequirements[0].id: NFR-001\nrequirements[0].category: performance\nrequirements[0].requirement: The request intake API should respond within two seconds for normal payload sizes.\nrequirements[0].priority: high\nrequirements[1].id: NFR-002\nrequirements[1].category: availability\nrequirements[1].requirement: The system should target 99.5 percent availability during business hours.\nrequirements[1].priority: high\nrequirements[2].id: NFR-003\nrequirements[2].category: security\nrequirements[2].requirement: Sensitive data must be encrypted in transit and at rest.\nrequirements[2].priority: high\nrequirements[3].id: NFR-004\nrequirements[3].category: auditability\nrequirements[3].requirement: Critical user and system actions must be captured in an audit log.\nrequirements[3].priority: high\nrequirements[4].id: NFR-005\nrequirements[4].category: scalability\nrequirements[4].requirement: Request intake and workflow processing should scale horizontally.\nrequirements[4].priority: medium\nrequirements[5].id: NFR-006\nrequirements[5].category: recoverability\nrequirements[5].requirement: Workflow state must be recoverable after service restart or transient infrastructure failure.\nrequirements[5].priority: high",
+      "level": 1,
+      "page_number": null,
+      "source_span": null
+    }
+  ],
+  "tables": [],
+  "raw_metadata": {
+    "top_level_type": "dict"
+  }
+}

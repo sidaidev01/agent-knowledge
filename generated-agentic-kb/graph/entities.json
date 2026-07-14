@@ -1,0 +1,1482 @@
+[
+  {
+    "entity_id": "ent_51c817ab85",
+    "name": "Accepted",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_df4c0c51e0",
+      "ku_fa39b79b00"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0f12541afc",
+    "name": "Access",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_58d1bbce29",
+    "name": "Add",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_9f3ab4647b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_69189a95ef",
+    "name": "Administrators",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_46f9e30981"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e628543691",
+    "name": "Advanced",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d87c448044",
+    "name": "All",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72578b3e8a"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a033a528b6",
+    "name": "API",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_02eff4fd57",
+      "ku_d639c3338b",
+      "ku_9ab8916dc4",
+      "ku_0cad0ffb4f",
+      "ku_fe5b2d3482",
+      "ku_402237225d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_98989e06bd",
+    "name": "API Gateway",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7e6674d509",
+    "name": "APIs",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_3b1d9edb03"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_59494695a3",
+    "name": "Approval",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_722e8b64c0",
+    "name": "Approval Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_96a774d6cf",
+    "name": "Approvers",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_46f9e30981",
+      "ku_14065576a1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f380cbcd9a",
+    "name": "Architecture",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d71b561595",
+    "name": "Architecture Team Version",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a48ee10716",
+      "ku_749f2cd8cb"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7876153ada",
+    "name": "Audit",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fe5b2d3482",
+      "ku_ce41adf2c8",
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9010d521ac",
+    "name": "Audit Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_dec0734503",
+    "name": "Avoid",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ff9e8f1eca",
+    "name": "Backlog",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a31e44e054",
+    "name": "Better",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb2816872"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_80754af91b",
+    "name": "Build",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6a577a7743",
+    "name": "Business",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_46f9e30981"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c8b5f948b0",
+    "name": "Business Team Version",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_af6a13b182"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fbc259d1f7",
+    "name": "Capture",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_e8ac00c7d2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ad49510a2a",
+    "name": "Captures",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d2a04d7130",
+    "name": "Client",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9b7c68a918",
+    "name": "Create",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1210cdffc1",
+    "name": "Critical",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6cc981744e",
+    "name": "CSV",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_405ab5d2b9",
+    "name": "Current",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_af1c960435"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f9ac14b63a",
+    "name": "Custom",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a17c9aaa61",
+    "name": "Data",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_402237225d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6d613a1ee0",
+    "name": "Database",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0ed1c24d83",
+    "name": "Database Row",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_03a1ccd411",
+    "name": "Decouples",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a22c6a976d",
+    "name": "Define",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_056f118278",
+    "name": "Design",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1f1adf2845",
+    "name": "Downstream",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a2e71035e4",
+      "ku_de0acaeb2c",
+      "ku_3b1d9edb03",
+      "ku_402237225d",
+      "ku_ad2bb683f2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_4366936129",
+    "name": "Downstream Execution System",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5e4cd5ffe4",
+    "name": "Duplicate",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b32f279e54",
+    "name": "Each",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_579564f2a2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a88b7dcd1a",
+    "name": "Email",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a2e71035e4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9905c33933",
+    "name": "Enable",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0be304ebe7",
+      "ku_e8ac00c7d2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a0ac67e24b",
+    "name": "Engineering Team",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_85b4c64aad",
+    "name": "Engineering Team Version",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_19b77b4a06"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_052a3c1607",
+    "name": "Enterprise",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_402237225d",
+      "ku_ad2bb683f2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bf5f9a9da4",
+    "name": "Establish",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_e8ac00c7d2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0bf04e42d3",
+    "name": "Expand",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9f3ab4647b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_acbd4a8b41",
+    "name": "Exposes",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5f5f8758f5",
+    "name": "Failed",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_daf6b585b3",
+    "name": "Faster",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb2816872"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_52e6d8ab88",
+    "name": "Full",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9ec3988878",
+    "name": "Fully",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0018516ff7",
+    "name": "Functional Requirements",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a2dd7ec666",
+    "name": "Handle",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9235afd3e9",
+    "name": "High",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7b5348a398",
+    "name": "HLD",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_628e4e07a1",
+    "name": "Identity Provider",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a2e71035e4"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ec8995d15b",
+    "name": "Identity Provider Row",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_033fa5d8d9",
+    "name": "Implement",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_e8ac00c7d2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_69a42959af",
+    "name": "Improve",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0be304ebe7",
+      "ku_9f3ab4647b"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_2ecffa0d0a",
+    "name": "Improved",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb2816872"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7efea8ff96",
+    "name": "Incomplete",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_de0acaeb2c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_06eff51013",
+    "name": "Integration",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_1264bdfe5f",
+    "name": "Keep",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fd6dc7efb2",
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a62f2225bf",
+    "name": "Key",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5821eb27d7",
+    "name": "Make",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a6d35400cc",
+    "name": "Manages",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_cd357c16c6",
+    "name": "Mandatory",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fe5b2d3482"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b363713a93",
+    "name": "Manual",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fe5b2d3482",
+      "ku_72b50a3d20",
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_20af418657",
+    "name": "Medium",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_279e1fb3e3",
+    "name": "Message Queue",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5b58682563",
+    "name": "Message Queue Row",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c1ab9924ec",
+    "name": "Monitoring",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a2e71035e4",
+      "ku_402237225d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_740698bd41",
+    "name": "NFR",
+    "entity_type": "acronym",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_37031f99ac",
+    "name": "Non",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_310ec4e621",
+    "name": "Notification",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_de0acaeb2c",
+      "ku_fe5b2d3482",
+      "ku_402237225d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3aca8b35c5",
+    "name": "Notification Platform Row",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b2fc791980",
+    "name": "Notification Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_4f08301dcb",
+    "name": "Notify",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7a65affc3d",
+    "name": "Operational",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3b1d9edb03",
+      "ku_77e0f0ba52"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e8c39c4d7e",
+    "name": "Operations",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_46f9e30981",
+      "ku_ad2bb683f2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_579233b2c4",
+    "name": "Owner",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a48ee10716",
+      "ku_749f2cd8cb",
+      "ku_19b77b4a06",
+      "ku_af6a13b182"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f431573993",
+    "name": "Poorly",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_de0acaeb2c"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_866e90dff0",
+    "name": "Prefer",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e900984dc9",
+    "name": "Preserve",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6dd8429cc9",
+    "name": "Processing",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c2fb38edb2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_38a007151a",
+    "name": "Product",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3b1d9edb03",
+      "ku_19b77b4a06",
+      "ku_af6a13b182",
+      "ku_46f9e30981",
+      "ku_ad2bb683f2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_4ab69d1f44",
+    "name": "Provide",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_0be304ebe7",
+      "ku_e8ac00c7d2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6bb5ff54d3",
+    "name": "Provides",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_75c0533730",
+    "name": "Ready",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_48c3689f6d",
+    "name": "Reduce",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0be304ebe7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e6642a951d",
+    "name": "Reduced",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_1fb2816872"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_91b5c0a6d4",
+    "name": "Replacement",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_9fceada287",
+    "name": "Reporting",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3b1d9edb03"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0588dd9d06",
+    "name": "Reporting Database Row",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bd54da830e",
+    "name": "Reporting Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_088e29b0ab",
+    "name": "Request",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f",
+      "ku_800d1e7a07",
+      "ku_fe5b2d3482",
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6c98408d73",
+    "name": "Request ID",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_fe5b2d3482"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_f344a57551",
+    "name": "Request Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ad5a81a3bc",
+    "name": "Requester",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_54faec366d",
+    "name": "Requests",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_14065576a1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_8dca46428d",
+    "name": "Role",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_fe5b2d3482"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_fc166eb813",
+    "name": "Route",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e8cdc05b34",
+    "name": "Row",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_6c30d26153",
+    "name": "Rows",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3559d7accf",
+    "name": "Search",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fe5b2d3482"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_37ed539c0c",
+    "name": "Send",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_255e2c5c65",
+    "name": "Sends",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7a9b93cfa6",
+    "name": "Sensitive",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0cad0ffb4f",
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ac5d84bfae",
+    "name": "Stage",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c2fb38edb2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_015d5296c2",
+    "name": "Standardize",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_0be304ebe7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_3a21295d81",
+    "name": "Store",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fd6dc7efb2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_00870f5d78",
+    "name": "Stores",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_d01593a7b3",
+    "name": "Story",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5bdcd3c0d4",
+    "name": "Support",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07",
+      "ku_0be304ebe7",
+      "ku_46f9e30981",
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_317f1e761f",
+    "name": "System",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c38e78c8c7"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_7fbb727db4",
+    "name": "Task",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_30f7a16c51",
+    "name": "Technology",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_46f9e30981"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_bbccdf2efb",
+    "name": "The",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_02eff4fd57",
+      "ku_72578b3e8a",
+      "ku_d639c3338b",
+      "ku_9032ab69d4",
+      "ku_9ab8916dc4",
+      "ku_15ab4f123d",
+      "ku_ac0bfc82d0",
+      "ku_51bf879210",
+      "ku_fe3109bd43",
+      "ku_0cad0ffb4f",
+      "ku_024e619611",
+      "ku_af1c960435",
+      "ku_38358837c3",
+      "ku_79eccb59f4",
+      "ku_3792586bbf",
+      "ku_c4a95dd8f4",
+      "ku_fded07aeda",
+      "ku_7600bafefa",
+      "ku_fe5b2d3482",
+      "ku_fa39b79b00",
+      "ku_21c2432dbd",
+      "ku_5550ac5b02",
+      "ku_77e0f0ba52",
+      "ku_ce41adf2c8",
+      "ku_402237225d",
+      "ku_579564f2a2",
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_aa9aa32c83",
+    "name": "The HLD",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_402237225d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_81b781d39d",
+    "name": "These",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_af1c960435"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_34fb3300b9",
+    "name": "Third",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_72b50a3d20"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_c2543fff3b",
+    "name": "This",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3792586bbf",
+      "ku_c4a95dd8f4",
+      "ku_fded07aeda",
+      "ku_7600bafefa"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_928c6786e6",
+    "name": "Traceability",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_579564f2a2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_aeee579836",
+    "name": "Transient",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ea4adba8db",
+    "name": "Transitions",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_21c2432dbd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_04489a12bb",
+    "name": "Use",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_fd6dc7efb2",
+      "ku_a6dcc18afd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_12dea96fec",
+    "name": "User",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_5b7dcd14a4",
+    "name": "Users",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_3b1d9edb03",
+      "ku_d639c3338b",
+      "ku_1d23deadbf",
+      "ku_800d1e7a07",
+      "ku_5550ac5b02",
+      "ku_ad2bb683f2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_32c204f2ec",
+    "name": "Validates",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_e190f98eed",
+    "name": "Web Application",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_a110e6b9a3",
+    "name": "What",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_ca01288e7d",
+      "ku_579564f2a2",
+      "ku_1f4eb3528d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_ed04ff4dab",
+    "name": "Which",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_ca01288e7d",
+      "ku_579564f2a2",
+      "ku_1f4eb3528d"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_b7adf77905",
+    "name": "Who",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_579564f2a2"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_0d4e654c61",
+    "name": "Without",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_38358837c3"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_899531e0f8",
+    "name": "Workflow",
+    "entity_type": "concept",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_c2fb38edb2",
+      "ku_0cad0ffb4f",
+      "ku_800d1e7a07",
+      "ku_fe5b2d3482",
+      "ku_21c2432dbd",
+      "ku_f7f899cbd1"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_831012a7af",
+    "name": "Workflow Service",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_9e4a6172da",
+      "ku_012d66a3bd"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "entity_id": "ent_31a5b2012f",
+    "name": "Workflow Service Row",
+    "entity_type": "system",
+    "aliases": [],
+    "source_unit_ids": [
+      "ku_800d1e7a07"
+    ],
+    "confidence": 0.65
+  }
+]

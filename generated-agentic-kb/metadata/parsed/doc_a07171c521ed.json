@@ -1,0 +1,117 @@
+{
+  "document_id": "doc_a07171c521ed",
+  "source_path": "C:\\Users\\sidharth.manmadhan\\OneDrive - ascendion\\Documents\\kb_pipeline\\input_files\\hld_tickets.csv",
+  "file_name": "hld_tickets.csv",
+  "extension": ".csv",
+  "text": "CSV columns: ticket_id, title, type, priority, status, description, acceptance_criteria, dependencies\nRows: 8\nRow 1: ticket_id=HLD-001, title=Create request intake flow, type=Story, priority=High, status=Ready, description=Build request creation capability with validation and request ID assignment, acceptance_criteria=Request ID is generated; required fields are validated; invalid requests return clear errors; accepted requests are stored, dependencies=Identity Provider\nRow 2: ticket_id=HLD-002, title=Add workflow orchestration, type=Story, priority=High, status=Ready, description=Implement stage-based workflow processing for accepted requests, acceptance_criteria=Workflow stages are tracked; transitions are persisted; failed transitions can be retried, dependencies=Message Queue\nRow 3: ticket_id=HLD-003, title=Implement manual approval queue, type=Story, priority=Medium, status=Backlog, description=Route requests requiring review to operations users, acceptance_criteria=Approval queue displays pending requests; approver can approve or reject; decision is audited, dependencies=Workflow Service\nRow 4: ticket_id=HLD-004, title=Send status notifications, type=Story, priority=Medium, status=Backlog, description=Notify users and operations teams about important request events, acceptance_criteria=Requester receives terminal-state notification; operations receives manual-review notification; duplicate notifications are suppressed, dependencies=Notification Platform\nRow 5: ticket_id=HLD-005, title=Create audit logging, type=Story, priority=High, status=Ready, description=Capture critical user and system actions for traceability, acceptance_criteria=Request creation is audited; approval decisions are audited; status changes are audited; audit records are searchable, dependencies=Database\nRow 6: ticket_id=HLD-006, title=Create operational reporting, type=Story, priority=Medium, status=Backlog, description=Provide request search and metrics reporting, acceptance_criteria=Users can search by ID/status/date; metrics show volume/failures/processing time; export is available, dependencies=Reporting Database\nRow 7: ticket_id=HLD-007, title=Define role-based access, type=Task, priority=High, status=Ready, description=Define roles and permissions for requester operations support and admin users, acceptance_criteria=Role matrix is documented; protected operations require authorization; unauthorized access is rejected, dependencies=Identity Provider\nRow 8: ticket_id=HLD-008, title=Handle downstream failures, type=Story, priority=High, status=Backlog, description=Support retries and exception visibility for downstream execution failures, acceptance_criteria=Transient failures retry; permanent failures move to exception state; operations can view failure reason, dependencies=Downstream Execution System",
+  "sections": [
+    {
+      "title": "CSV Dataset",
+      "content": "CSV columns: ticket_id, title, type, priority, status, description, acceptance_criteria, dependencies\nRows: 8\nRow 1: ticket_id=HLD-001, title=Create request intake flow, type=Story, priority=High, status=Ready, description=Build request creation capability with validation and request ID assignment, acceptance_criteria=Request ID is generated; required fields are validated; invalid requests return clear errors; accepted requests are stored, dependencies=Identity Provider\nRow 2: ticket_id=HLD-002, title=Add workflow orchestration, type=Story, priority=High, status=Ready, description=Implement stage-based workflow processing for accepted requests, acceptance_criteria=Workflow stages are tracked; transitions are persisted; failed transitions can be retried, dependencies=Message Queue\nRow 3: ticket_id=HLD-003, title=Implement manual approval queue, type=Story, priority=Medium, status=Backlog, description=Route requests requiring review to operations users, acceptance_criteria=Approval queue displays pending requests; approver can approve or reject; decision is audited, dependencies=Workflow Service\nRow 4: ticket_id=HLD-004, title=Send status notifications, type=Story, priority=Medium, status=Backlog, description=Notify users and operations teams about important request events, acceptance_criteria=Requester receives terminal-state notification; operations receives manual-review notification; duplicate notifications are suppressed, dependencies=Notification Platform\nRow 5: ticket_id=HLD-005, title=Create audit logging, type=Story, priority=High, status=Ready, description=Capture critical user and system actions for traceability, acceptance_criteria=Request creation is audited; approval decisions are audited; status changes are audited; audit records are searchable, dependencies=Database\nRow 6: ticket_id=HLD-006, title=Create operational reporting, type=Story, priority=Medium, status=Backlog, description=Provide request search and metrics reporting, acceptance_criteria=Users can search by ID/status/date; metrics show volume/failures/processing time; export is available, dependencies=Reporting Database\nRow 7: ticket_id=HLD-007, title=Define role-based access, type=Task, priority=High, status=Ready, description=Define roles and permissions for requester operations support and admin users, acceptance_criteria=Role matrix is documented; protected operations require authorization; unauthorized access is rejected, dependencies=Identity Provider\nRow 8: ticket_id=HLD-008, title=Handle downstream failures, type=Story, priority=High, status=Backlog, description=Support retries and exception visibility for downstream execution failures, acceptance_criteria=Transient failures retry; permanent failures move to exception state; operations can view failure reason, dependencies=Downstream Execution System",
+      "level": 1,
+      "page_number": null,
+      "source_span": null
+    }
+  ],
+  "tables": [
+    {
+      "name": "hld_tickets",
+      "headers": [
+        "ticket_id",
+        "title",
+        "type",
+        "priority",
+        "status",
+        "description",
+        "acceptance_criteria",
+        "dependencies"
+      ],
+      "rows": [
+        {
+          "ticket_id": "HLD-001",
+          "title": "Create request intake flow",
+          "type": "Story",
+          "priority": "High",
+          "status": "Ready",
+          "description": "Build request creation capability with validation and request ID assignment",
+          "acceptance_criteria": "Request ID is generated; required fields are validated; invalid requests return clear errors; accepted requests are stored",
+          "dependencies": "Identity Provider"
+        },
+        {
+          "ticket_id": "HLD-002",
+          "title": "Add workflow orchestration",
+          "type": "Story",
+          "priority": "High",
+          "status": "Ready",
+          "description": "Implement stage-based workflow processing for accepted requests",
+          "acceptance_criteria": "Workflow stages are tracked; transitions are persisted; failed transitions can be retried",
+          "dependencies": "Message Queue"
+        },
+        {
+          "ticket_id": "HLD-003",
+          "title": "Implement manual approval queue",
+          "type": "Story",
+          "priority": "Medium",
+          "status": "Backlog",
+          "description": "Route requests requiring review to operations users",
+          "acceptance_criteria": "Approval queue displays pending requests; approver can approve or reject; decision is audited",
+          "dependencies": "Workflow Service"
+        },
+        {
+          "ticket_id": "HLD-004",
+          "title": "Send status notifications",
+          "type": "Story",
+          "priority": "Medium",
+          "status": "Backlog",
+          "description": "Notify users and operations teams about important request events",
+          "acceptance_criteria": "Requester receives terminal-state notification; operations receives manual-review notification; duplicate notifications are suppressed",
+          "dependencies": "Notification Platform"
+        },
+        {
+          "ticket_id": "HLD-005",
+          "title": "Create audit logging",
+          "type": "Story",
+          "priority": "High",
+          "status": "Ready",
+          "description": "Capture critical user and system actions for traceability",
+          "acceptance_criteria": "Request creation is audited; approval decisions are audited; status changes are audited; audit records are searchable",
+          "dependencies": "Database"
+        },
+        {
+          "ticket_id": "HLD-006",
+          "title": "Create operational reporting",
+          "type": "Story",
+          "priority": "Medium",
+          "status": "Backlog",
+          "description": "Provide request search and metrics reporting",
+          "acceptance_criteria": "Users can search by ID/status/date; metrics show volume/failures/processing time; export is available",
+          "dependencies": "Reporting Database"
+        },
+        {
+          "ticket_id": "HLD-007",
+          "title": "Define role-based access",
+          "type": "Task",
+          "priority": "High",
+          "status": "Ready",
+          "description": "Define roles and permissions for requester operations support and admin users",
+          "acceptance_criteria": "Role matrix is documented; protected operations require authorization; unauthorized access is rejected",
+          "dependencies": "Identity Provider"
+        },
+        {
+          "ticket_id": "HLD-008",
+          "title": "Handle downstream failures",
+          "type": "Story",
+          "priority": "High",
+          "status": "Backlog",
+          "description": "Support retries and exception visibility for downstream execution failures",
+          "acceptance_criteria": "Transient failures retry; permanent failures move to exception state; operations can view failure reason",
+          "dependencies": "Downstream Execution System"
+        }
+      ]
+    }
+  ],
+  "raw_metadata": {
+    "row_count": 8,
+    "column_count": 8
+  }
+}

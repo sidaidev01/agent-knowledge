@@ -1,0 +1,88 @@
+{
+  "document_id": "doc_7fcb387f099a",
+  "source_path": "C:\\Users\\sidharth.manmadhan\\OneDrive - ascendion\\Documents\\kb_pipeline\\input_files\\hld_feature_details.md",
+  "file_name": "hld_feature_details.md",
+  "extension": ".md",
+  "text": "# Feature Details\n\nOwner: Product / Engineering Team\nVersion: 1.0\n\n## Feature: Request Intake\n\nUsers can create a new request through a web interface or API. The system validates mandatory fields, assigns a request ID, stores the request, and returns an initial status.\n\n### Functional Requirements\n\n- The system must create a unique request ID.\n- The system must validate required fields before accepting a request.\n- The system must reject duplicate request submissions when the idempotency key already exists.\n- The system must persist request payload, requester identity, timestamp, and initial status.\n\n### Non-Functional Requirements\n\n- The intake API should respond within two seconds for normal payload sizes.\n- The intake flow must support audit logging.\n- The intake service must be horizontally scalable.\n\n## Feature: Processing Workflow\n\nAccepted requests move through validation, enrichment, approval, execution, and completion stages.\n\n### Functional Requirements\n\n- The system must track the current workflow stage.\n- The system must create a processing event for each stage transition.\n- The system must route requests requiring manual review to an approval queue.\n- The system must support retry for transient downstream failures.\n\n### Non-Functional Requirements\n\n- Workflow state must be recoverable after service restart.\n- Stage transitions must be idempotent.\n- Processing events must be available for operational monitoring.\n\n## Feature: Notifications\n\nThe system sends notifications when requests are submitted, approved, rejected, failed, or completed.\n\n### Functional Requirements\n\n- The system must notify the requester when the request reaches a terminal state.\n- The system must notify operations users when manual review is required.\n- The system must suppress duplicate notifications for the same event.\n\n## Feature: Reporting\n\nUsers can view request status, processing history, exception counts, and operational metrics.\n\n### Functional Requirements\n\n- The system must provide request search by request ID, requester, status, and date range.\n- The system must expose operational metrics for request volume, failures, approvals, and processing time.\n- The system must support export of filtered results.\n\n",
+  "sections": [
+    {
+      "title": "Feature Details",
+      "content": "Owner: Product / Engineering Team\nVersion: 1.0",
+      "level": 1,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Feature: Request Intake",
+      "content": "Users can create a new request through a web interface or API. The system validates mandatory fields, assigns a request ID, stores the request, and returns an initial status.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Functional Requirements",
+      "content": "- The system must create a unique request ID.\n- The system must validate required fields before accepting a request.\n- The system must reject duplicate request submissions when the idempotency key already exists.\n- The system must persist request payload, requester identity, timestamp, and initial status.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Non-Functional Requirements",
+      "content": "- The intake API should respond within two seconds for normal payload sizes.\n- The intake flow must support audit logging.\n- The intake service must be horizontally scalable.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Feature: Processing Workflow",
+      "content": "Accepted requests move through validation, enrichment, approval, execution, and completion stages.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Functional Requirements",
+      "content": "- The system must track the current workflow stage.\n- The system must create a processing event for each stage transition.\n- The system must route requests requiring manual review to an approval queue.\n- The system must support retry for transient downstream failures.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Non-Functional Requirements",
+      "content": "- Workflow state must be recoverable after service restart.\n- Stage transitions must be idempotent.\n- Processing events must be available for operational monitoring.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Feature: Notifications",
+      "content": "The system sends notifications when requests are submitted, approved, rejected, failed, or completed.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Functional Requirements",
+      "content": "- The system must notify the requester when the request reaches a terminal state.\n- The system must notify operations users when manual review is required.\n- The system must suppress duplicate notifications for the same event.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Feature: Reporting",
+      "content": "Users can view request status, processing history, exception counts, and operational metrics.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Functional Requirements",
+      "content": "- The system must provide request search by request ID, requester, status, and date range.\n- The system must expose operational metrics for request volume, failures, approvals, and processing time.\n- The system must support export of filtered results.",
+      "level": 3,
+      "page_number": null,
+      "source_span": null
+    }
+  ],
+  "tables": [],
+  "raw_metadata": {}
+}

@@ -1,0 +1,60 @@
+{
+  "document_id": "doc_e168079199de",
+  "source_path": "C:\\Users\\sidharth.manmadhan\\OneDrive - ascendion\\Documents\\kb_pipeline\\input_files\\hld_architecture_notes.md",
+  "file_name": "hld_architecture_notes.md",
+  "extension": ".md",
+  "text": "# Architecture Notes\n\nOwner: Architecture Team\nVersion: 1.0\n\n## Overview\n\nThe solution uses a modular service architecture with separate responsibilities for user experience, API access, workflow orchestration, persistence, notification, reporting, and audit logging.\n\n## Candidate Components\n\n- Web Application: Provides user interface for request submission, status tracking, and administrative actions.\n- API Gateway: Exposes secured APIs and handles routing, authentication integration, and request throttling.\n- Request Service: Validates incoming requests and stores request records.\n- Workflow Service: Manages request stage transitions and orchestration.\n- Approval Service: Manages manual review queues and approval decisions.\n- Notification Service: Sends user and operational notifications.\n- Reporting Service: Provides dashboards, exports, and operational metrics.\n- Audit Service: Captures user and system actions for traceability.\n- Database: Stores request records, workflow state, approvals, and configuration.\n- Message Queue: Decouples request intake from asynchronous processing.\n\n## Integration Points\n\n- Identity Provider for authentication and user claims.\n- Email or messaging platform for notifications.\n- Downstream execution system for final request fulfillment.\n- Monitoring platform for logs, metrics, alerts, and traces.\n\n## Data Flow\n\n1. User submits a request through the Web Application or API Gateway.\n2. Request Service validates and persists the request.\n3. Request Service publishes a request-created event to the Message Queue.\n4. Workflow Service consumes the event and starts processing.\n5. Approval Service is invoked when manual review is required.\n6. Notification Service sends status updates.\n7. Reporting Service reads operational data for dashboards and exports.\n8. Audit Service records critical actions throughout the flow.\n\n## Key Design Decisions\n\n- Use asynchronous processing for long-running workflow stages.\n- Store workflow state durably to support recovery.\n- Use idempotency keys to prevent duplicate request processing.\n- Keep audit logging separate from business transaction handling.\n- Use role-based authorization for all privileged actions.\n\n## Risks\n\n- Downstream execution system latency may affect completion time.\n- Incomplete source data may increase exception volume.\n- Notification failures may reduce user visibility.\n- Poorly defined roles may create access-control gaps.\n\n",
+  "sections": [
+    {
+      "title": "Architecture Notes",
+      "content": "Owner: Architecture Team\nVersion: 1.0",
+      "level": 1,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Overview",
+      "content": "The solution uses a modular service architecture with separate responsibilities for user experience, API access, workflow orchestration, persistence, notification, reporting, and audit logging.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Candidate Components",
+      "content": "- Web Application: Provides user interface for request submission, status tracking, and administrative actions.\n- API Gateway: Exposes secured APIs and handles routing, authentication integration, and request throttling.\n- Request Service: Validates incoming requests and stores request records.\n- Workflow Service: Manages request stage transitions and orchestration.\n- Approval Service: Manages manual review queues and approval decisions.\n- Notification Service: Sends user and operational notifications.\n- Reporting Service: Provides dashboards, exports, and operational metrics.\n- Audit Service: Captures user and system actions for traceability.\n- Database: Stores request records, workflow state, approvals, and configuration.\n- Message Queue: Decouples request intake from asynchronous processing.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Integration Points",
+      "content": "- Identity Provider for authentication and user claims.\n- Email or messaging platform for notifications.\n- Downstream execution system for final request fulfillment.\n- Monitoring platform for logs, metrics, alerts, and traces.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Data Flow",
+      "content": "1. User submits a request through the Web Application or API Gateway.\n2. Request Service validates and persists the request.\n3. Request Service publishes a request-created event to the Message Queue.\n4. Workflow Service consumes the event and starts processing.\n5. Approval Service is invoked when manual review is required.\n6. Notification Service sends status updates.\n7. Reporting Service reads operational data for dashboards and exports.\n8. Audit Service records critical actions throughout the flow.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Key Design Decisions",
+      "content": "- Use asynchronous processing for long-running workflow stages.\n- Store workflow state durably to support recovery.\n- Use idempotency keys to prevent duplicate request processing.\n- Keep audit logging separate from business transaction handling.\n- Use role-based authorization for all privileged actions.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    },
+    {
+      "title": "Risks",
+      "content": "- Downstream execution system latency may affect completion time.\n- Incomplete source data may increase exception volume.\n- Notification failures may reduce user visibility.\n- Poorly defined roles may create access-control gaps.",
+      "level": 2,
+      "page_number": null,
+      "source_span": null
+    }
+  ],
+  "tables": [],
+  "raw_metadata": {}
+}

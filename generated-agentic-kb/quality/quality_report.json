@@ -1,0 +1,15 @@
+{
+  "job_id": "20260714151141-61c656fa",
+  "confidence_score": 0.63,
+  "findings": [],
+  "missing_information": [
+    "doc_e168079199de.business_unit",
+    "doc_0783b704b8c7.business_unit",
+    "doc_7fcb387f099a.business_unit",
+    "doc_bdd550153c25.business_unit",
+    "doc_a07171c521ed.business_unit",
+    "doc_a07171c521ed.owner",
+    "doc_a07171c521ed.version",
+    "doc_e4c0ca91f00f.business_unit"
+  ]
+}
