@@ -1,0 +1,139 @@
+id,label,type,confidence,aliases,source_unit_ids
+ent_51c817ab85,Accepted,concept,0.65,,ku_df4c0c51e0|ku_fa39b79b00
+ent_0f12541afc,Access,concept,0.65,,ku_f7f899cbd1
+ent_58d1bbce29,Add,concept,0.65,,ku_800d1e7a07|ku_9f3ab4647b
+ent_69189a95ef,Administrators,concept,0.65,,ku_46f9e30981
+ent_e628543691,Advanced,concept,0.65,,ku_72b50a3d20
+ent_d87c448044,All,concept,0.65,,ku_72578b3e8a
+ent_a033a528b6,API,acronym,0.65,,ku_02eff4fd57|ku_d639c3338b|ku_9ab8916dc4|ku_0cad0ffb4f|ku_fe5b2d3482|ku_402237225d
+ent_98989e06bd,API Gateway,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_7e6674d509,APIs,system,0.65,,ku_9e4a6172da|ku_3b1d9edb03
+ent_59494695a3,Approval,concept,0.65,,ku_800d1e7a07
+ent_722e8b64c0,Approval Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_96a774d6cf,Approvers,concept,0.65,,ku_46f9e30981|ku_14065576a1
+ent_f380cbcd9a,Architecture,concept,0.65,,ku_0cad0ffb4f
+ent_d71b561595,Architecture Team Version,concept,0.65,,ku_a48ee10716|ku_749f2cd8cb
+ent_7876153ada,Audit,concept,0.65,,ku_fe5b2d3482|ku_ce41adf2c8|ku_c38e78c8c7
+ent_9010d521ac,Audit Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_dec0734503,Avoid,concept,0.65,,ku_a6dcc18afd
+ent_ff9e8f1eca,Backlog,concept,0.65,,ku_800d1e7a07
+ent_a31e44e054,Better,concept,0.65,,ku_1fb2816872
+ent_80754af91b,Build,concept,0.65,,ku_800d1e7a07
+ent_6a577a7743,Business,concept,0.65,,ku_46f9e30981
+ent_c8b5f948b0,Business Team Version,concept,0.65,,ku_af6a13b182
+ent_fbc259d1f7,Capture,concept,0.65,,ku_800d1e7a07|ku_e8ac00c7d2
+ent_ad49510a2a,Captures,concept,0.65,,ku_9e4a6172da
+ent_d2a04d7130,Client,concept,0.65,,ku_f7f899cbd1
+ent_9b7c68a918,Create,concept,0.65,,ku_800d1e7a07
+ent_1210cdffc1,Critical,concept,0.65,,ku_0cad0ffb4f
+ent_6cc981744e,CSV,acronym,0.65,,ku_800d1e7a07
+ent_405ab5d2b9,Current,concept,0.65,,ku_af1c960435
+ent_f9ac14b63a,Custom,concept,0.65,,ku_72b50a3d20
+ent_a17c9aaa61,Data,concept,0.65,,ku_402237225d
+ent_6d613a1ee0,Database,system,0.65,,ku_9e4a6172da
+ent_0ed1c24d83,Database Row,system,0.65,,ku_800d1e7a07
+ent_03a1ccd411,Decouples,concept,0.65,,ku_9e4a6172da
+ent_a22c6a976d,Define,concept,0.65,,ku_800d1e7a07
+ent_056f118278,Design,concept,0.65,,ku_a6dcc18afd
+ent_1f1adf2845,Downstream,concept,0.65,,ku_a2e71035e4|ku_de0acaeb2c|ku_3b1d9edb03|ku_402237225d|ku_ad2bb683f2
+ent_4366936129,Downstream Execution System,system,0.65,,ku_800d1e7a07
+ent_5e4cd5ffe4,Duplicate,concept,0.65,,ku_c38e78c8c7
+ent_b32f279e54,Each,concept,0.65,,ku_579564f2a2
+ent_a88b7dcd1a,Email,concept,0.65,,ku_a2e71035e4
+ent_9905c33933,Enable,concept,0.65,,ku_0be304ebe7|ku_e8ac00c7d2
+ent_a0ac67e24b,Engineering Team,concept,0.65,,ku_0cad0ffb4f
+ent_85b4c64aad,Engineering Team Version,concept,0.65,,ku_19b77b4a06
+ent_052a3c1607,Enterprise,concept,0.65,,ku_402237225d|ku_ad2bb683f2
+ent_bf5f9a9da4,Establish,concept,0.65,,ku_e8ac00c7d2
+ent_0bf04e42d3,Expand,concept,0.65,,ku_9f3ab4647b
+ent_acbd4a8b41,Exposes,concept,0.65,,ku_9e4a6172da
+ent_5f5f8758f5,Failed,concept,0.65,,ku_c38e78c8c7
+ent_daf6b585b3,Faster,concept,0.65,,ku_1fb2816872
+ent_52e6d8ab88,Full,concept,0.65,,ku_72b50a3d20
+ent_9ec3988878,Fully,concept,0.65,,ku_72b50a3d20
+ent_0018516ff7,Functional Requirements,concept,0.65,,ku_0cad0ffb4f
+ent_a2dd7ec666,Handle,concept,0.65,,ku_800d1e7a07
+ent_9235afd3e9,High,concept,0.65,,ku_800d1e7a07
+ent_7b5348a398,HLD,acronym,0.65,,ku_800d1e7a07
+ent_628e4e07a1,Identity Provider,concept,0.65,,ku_a2e71035e4
+ent_ec8995d15b,Identity Provider Row,concept,0.65,,ku_800d1e7a07
+ent_033fa5d8d9,Implement,concept,0.65,,ku_800d1e7a07|ku_e8ac00c7d2
+ent_69a42959af,Improve,concept,0.65,,ku_0be304ebe7|ku_9f3ab4647b
+ent_2ecffa0d0a,Improved,concept,0.65,,ku_1fb2816872
+ent_7efea8ff96,Incomplete,concept,0.65,,ku_de0acaeb2c
+ent_06eff51013,Integration,concept,0.65,,ku_f7f899cbd1
+ent_1264bdfe5f,Keep,concept,0.65,,ku_fd6dc7efb2|ku_a6dcc18afd
+ent_a62f2225bf,Key,concept,0.65,,ku_c38e78c8c7
+ent_5821eb27d7,Make,concept,0.65,,ku_a6dcc18afd
+ent_a6d35400cc,Manages,concept,0.65,,ku_9e4a6172da
+ent_cd357c16c6,Mandatory,concept,0.65,,ku_fe5b2d3482
+ent_b363713a93,Manual,concept,0.65,,ku_fe5b2d3482|ku_72b50a3d20|ku_c38e78c8c7
+ent_20af418657,Medium,concept,0.65,,ku_800d1e7a07
+ent_279e1fb3e3,Message Queue,concept,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_5b58682563,Message Queue Row,concept,0.65,,ku_800d1e7a07
+ent_c1ab9924ec,Monitoring,concept,0.65,,ku_a2e71035e4|ku_402237225d
+ent_740698bd41,NFR,acronym,0.65,,ku_0cad0ffb4f
+ent_37031f99ac,Non,concept,0.65,,ku_0cad0ffb4f
+ent_310ec4e621,Notification,concept,0.65,,ku_de0acaeb2c|ku_fe5b2d3482|ku_402237225d
+ent_3aca8b35c5,Notification Platform Row,concept,0.65,,ku_800d1e7a07
+ent_b2fc791980,Notification Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_4f08301dcb,Notify,concept,0.65,,ku_800d1e7a07
+ent_7a65affc3d,Operational,concept,0.65,,ku_3b1d9edb03|ku_77e0f0ba52
+ent_e8c39c4d7e,Operations,concept,0.65,,ku_46f9e30981|ku_ad2bb683f2
+ent_579233b2c4,Owner,concept,0.65,,ku_a48ee10716|ku_749f2cd8cb|ku_19b77b4a06|ku_af6a13b182
+ent_f431573993,Poorly,concept,0.65,,ku_de0acaeb2c
+ent_866e90dff0,Prefer,concept,0.65,,ku_a6dcc18afd
+ent_e900984dc9,Preserve,concept,0.65,,ku_a6dcc18afd
+ent_6dd8429cc9,Processing,concept,0.65,,ku_c2fb38edb2
+ent_38a007151a,Product,concept,0.65,,ku_3b1d9edb03|ku_19b77b4a06|ku_af6a13b182|ku_46f9e30981|ku_ad2bb683f2
+ent_4ab69d1f44,Provide,concept,0.65,,ku_800d1e7a07|ku_0be304ebe7|ku_e8ac00c7d2
+ent_6bb5ff54d3,Provides,concept,0.65,,ku_9e4a6172da
+ent_75c0533730,Ready,concept,0.65,,ku_800d1e7a07
+ent_48c3689f6d,Reduce,concept,0.65,,ku_0be304ebe7
+ent_e6642a951d,Reduced,concept,0.65,,ku_1fb2816872
+ent_91b5c0a6d4,Replacement,concept,0.65,,ku_72b50a3d20
+ent_9fceada287,Reporting,concept,0.65,,ku_3b1d9edb03
+ent_0588dd9d06,Reporting Database Row,system,0.65,,ku_800d1e7a07
+ent_bd54da830e,Reporting Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_088e29b0ab,Request,concept,0.65,,ku_0cad0ffb4f|ku_800d1e7a07|ku_fe5b2d3482|ku_c38e78c8c7
+ent_6c98408d73,Request ID,concept,0.65,,ku_800d1e7a07|ku_fe5b2d3482
+ent_f344a57551,Request Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_ad5a81a3bc,Requester,concept,0.65,,ku_800d1e7a07
+ent_54faec366d,Requests,concept,0.65,,ku_14065576a1
+ent_8dca46428d,Role,concept,0.65,,ku_800d1e7a07|ku_fe5b2d3482
+ent_fc166eb813,Route,concept,0.65,,ku_800d1e7a07
+ent_e8cdc05b34,Row,concept,0.65,,ku_800d1e7a07
+ent_6c30d26153,Rows,concept,0.65,,ku_800d1e7a07
+ent_3559d7accf,Search,concept,0.65,,ku_fe5b2d3482
+ent_37ed539c0c,Send,concept,0.65,,ku_800d1e7a07
+ent_255e2c5c65,Sends,concept,0.65,,ku_9e4a6172da
+ent_7a9b93cfa6,Sensitive,concept,0.65,,ku_0cad0ffb4f|ku_f7f899cbd1
+ent_ac5d84bfae,Stage,concept,0.65,,ku_c2fb38edb2
+ent_015d5296c2,Standardize,concept,0.65,,ku_0be304ebe7
+ent_3a21295d81,Store,concept,0.65,,ku_fd6dc7efb2
+ent_00870f5d78,Stores,concept,0.65,,ku_9e4a6172da
+ent_d01593a7b3,Story,concept,0.65,,ku_800d1e7a07
+ent_5bdcd3c0d4,Support,concept,0.65,,ku_800d1e7a07|ku_0be304ebe7|ku_46f9e30981|ku_c38e78c8c7
+ent_317f1e761f,System,system,0.65,,ku_c38e78c8c7
+ent_7fbb727db4,Task,concept,0.65,,ku_800d1e7a07
+ent_30f7a16c51,Technology,concept,0.65,,ku_46f9e30981
+ent_bbccdf2efb,The,concept,0.65,,ku_02eff4fd57|ku_72578b3e8a|ku_d639c3338b|ku_9032ab69d4|ku_9ab8916dc4|ku_15ab4f123d|ku_ac0bfc82d0|ku_51bf879210|ku_fe3109bd43|ku_0cad0ffb4f|ku_024e619611|ku_af1c960435|ku_38358837c3|ku_79eccb59f4|ku_3792586bbf|ku_c4a95dd8f4|ku_fded07aeda|ku_7600bafefa|ku_fe5b2d3482|ku_fa39b79b00|ku_21c2432dbd|ku_5550ac5b02|ku_77e0f0ba52|ku_ce41adf2c8|ku_402237225d|ku_579564f2a2|ku_f7f899cbd1
+ent_aa9aa32c83,The HLD,concept,0.65,,ku_402237225d
+ent_81b781d39d,These,concept,0.65,,ku_af1c960435
+ent_34fb3300b9,Third,concept,0.65,,ku_72b50a3d20
+ent_c2543fff3b,This,concept,0.65,,ku_3792586bbf|ku_c4a95dd8f4|ku_fded07aeda|ku_7600bafefa
+ent_928c6786e6,Traceability,concept,0.65,,ku_579564f2a2
+ent_aeee579836,Transient,concept,0.65,,ku_800d1e7a07
+ent_ea4adba8db,Transitions,concept,0.65,,ku_21c2432dbd
+ent_04489a12bb,Use,concept,0.65,,ku_fd6dc7efb2|ku_a6dcc18afd
+ent_12dea96fec,User,concept,0.65,,ku_012d66a3bd
+ent_5b7dcd14a4,Users,concept,0.65,,ku_3b1d9edb03|ku_d639c3338b|ku_1d23deadbf|ku_800d1e7a07|ku_5550ac5b02|ku_ad2bb683f2
+ent_32c204f2ec,Validates,concept,0.65,,ku_9e4a6172da
+ent_e190f98eed,Web Application,concept,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_a110e6b9a3,What,concept,0.65,,ku_ca01288e7d|ku_579564f2a2|ku_1f4eb3528d
+ent_ed04ff4dab,Which,concept,0.65,,ku_ca01288e7d|ku_579564f2a2|ku_1f4eb3528d
+ent_b7adf77905,Who,concept,0.65,,ku_579564f2a2
+ent_0d4e654c61,Without,concept,0.65,,ku_38358837c3
+ent_899531e0f8,Workflow,concept,0.65,,ku_c2fb38edb2|ku_0cad0ffb4f|ku_800d1e7a07|ku_fe5b2d3482|ku_21c2432dbd|ku_f7f899cbd1
+ent_831012a7af,Workflow Service,system,0.65,,ku_9e4a6172da|ku_012d66a3bd
+ent_31a5b2012f,Workflow Service Row,system,0.65,,ku_800d1e7a07

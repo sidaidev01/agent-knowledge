@@ -1,0 +1,189 @@
+{
+  "node_count": 138,
+  "edge_count": 400,
+  "entity_types": {
+    "concept": 120,
+    "acronym": 4,
+    "system": 14
+  },
+  "relationship_types": {
+    "control": 1,
+    "related_to": 15,
+    "dependency": 384
+  },
+  "top_connected_entities": [
+    {
+      "entity_id": "ent_58d1bbce29",
+      "name": "Add",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_59494695a3",
+      "name": "Approval",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_ff9e8f1eca",
+      "name": "Backlog",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_80754af91b",
+      "name": "Build",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_fbc259d1f7",
+      "name": "Capture",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_9b7c68a918",
+      "name": "Create",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_6cc981744e",
+      "name": "CSV",
+      "entity_type": "acronym",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_0ed1c24d83",
+      "name": "Database Row",
+      "entity_type": "system",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_a22c6a976d",
+      "name": "Define",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_4366936129",
+      "name": "Downstream Execution System",
+      "entity_type": "system",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_a2dd7ec666",
+      "name": "Handle",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_9235afd3e9",
+      "name": "High",
+      "entity_type": "concept",
+      "degree": 36
+    },
+    {
+      "entity_id": "ent_7b5348a398",
+      "name": "HLD",
+      "entity_type": "acronym",
+      "degree": 30
+    },
+    {
+      "entity_id": "ent_899531e0f8",
+      "name": "Workflow",
+      "entity_type": "concept",
+      "degree": 17
+    },
+    {
+      "entity_id": "ent_ec8995d15b",
+      "name": "Identity Provider Row",
+      "entity_type": "concept",
+      "degree": 13
+    },
+    {
+      "entity_id": "ent_033fa5d8d9",
+      "name": "Implement",
+      "entity_type": "concept",
+      "degree": 13
+    },
+    {
+      "entity_id": "ent_20af418657",
+      "name": "Medium",
+      "entity_type": "concept",
+      "degree": 13
+    },
+    {
+      "entity_id": "ent_5b58682563",
+      "name": "Message Queue Row",
+      "entity_type": "concept",
+      "degree": 13
+    },
+    {
+      "entity_id": "ent_3aca8b35c5",
+      "name": "Notification Platform Row",
+      "entity_type": "concept",
+      "degree": 13
+    },
+    {
+      "entity_id": "ent_4f08301dcb",
+      "name": "Notify",
+      "entity_type": "concept",
+      "degree": 13
+    }
+  ],
+  "isolated_entity_count": 95,
+  "isolated_entity_ids": [
+    "ent_69189a95ef",
+    "ent_e628543691",
+    "ent_d87c448044",
+    "ent_a033a528b6",
+    "ent_98989e06bd",
+    "ent_7e6674d509",
+    "ent_722e8b64c0",
+    "ent_96a774d6cf",
+    "ent_f380cbcd9a",
+    "ent_d71b561595",
+    "ent_7876153ada",
+    "ent_9010d521ac",
+    "ent_dec0734503",
+    "ent_a31e44e054",
+    "ent_6a577a7743",
+    "ent_c8b5f948b0",
+    "ent_ad49510a2a",
+    "ent_1210cdffc1",
+    "ent_405ab5d2b9",
+    "ent_f9ac14b63a",
+    "ent_a17c9aaa61",
+    "ent_6d613a1ee0",
+    "ent_03a1ccd411",
+    "ent_056f118278",
+    "ent_1f1adf2845",
+    "ent_5e4cd5ffe4",
+    "ent_b32f279e54",
+    "ent_a88b7dcd1a",
+    "ent_9905c33933",
+    "ent_a0ac67e24b",
+    "ent_85b4c64aad",
+    "ent_052a3c1607",
+    "ent_bf5f9a9da4",
+    "ent_0bf04e42d3",
+    "ent_acbd4a8b41",
+    "ent_5f5f8758f5",
+    "ent_daf6b585b3",
+    "ent_52e6d8ab88",
+    "ent_9ec3988878",
+    "ent_0018516ff7",
+    "ent_628e4e07a1",
+    "ent_69a42959af",
+    "ent_2ecffa0d0a",
+    "ent_7efea8ff96",
+    "ent_1264bdfe5f",
+    "ent_a62f2225bf",
+    "ent_5821eb27d7",
+    "ent_a6d35400cc",
+    "ent_cd357c16c6",
+    "ent_b363713a93"
+  ]
+}
