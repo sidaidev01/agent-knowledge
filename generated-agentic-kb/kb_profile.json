@@ -1,6 +1,0 @@
-{
-  "name": "agentic_kb",
-  "purpose": "Local document knowledge-base package for agentic retrieval and task context.",
-  "llm_usage": "LLM Lingua local prompt compression only; no hosted LLM API calls.",
-  "summary_compression": "LLM Lingua when installed and enabled, with optional local truncation fallback."
-}
