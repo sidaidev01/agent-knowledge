@@ -1,0 +1,19 @@
+{
+  "entity_fields": [
+    "entity_id",
+    "name",
+    "entity_type",
+    "aliases",
+    "source_unit_ids",
+    "confidence"
+  ],
+  "relationship_fields": [
+    "relationship_id",
+    "source_entity_id",
+    "target_entity_id",
+    "relationship_type",
+    "description",
+    "source_unit_ids",
+    "confidence"
+  ]
+}
